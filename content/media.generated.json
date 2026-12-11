@@ -1,0 +1,3241 @@
+[
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "front-elevation",
+    "role": "cover",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAcAA4BaJZgCdAEQEoKYqAD98HlI2LK+VM55xJ3wEZ2B+WhvSS+ObZNElvL58u1AcwfG8H+aQ2fBx/7Izy78AAAAAA==",
+    "alt": "Completed laboratory with brick facade, trees and a new kerbed forecourt",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/front-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/front-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "laboratory-interior",
+    "role": "hero",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAcAA4BaJZQAAfYOnLVaAADeKKixSk1VMvlLyGxE+6ASVcd/YxFgVTLLwAAA",
+    "alt": "Finished laboratory with rows of white benches",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/laboratory-interior-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/laboratory-interior-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/laboratory-interior-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "corner-view",
+    "role": "hero",
+    "width": 1810,
+    "height": 1810,
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQABAAA4BaJZACdAYx3vzVXTshgAD8jEaxSejetqFlfBxT6oJdZ0hn8mfD+EFPG6DQyKfmOHTclrqvbkdg13DY/TnJh04fJyi+YUQfaZdbM8GhbbmKTRNfi4pnHeIhBbNWM+d/X0vkhgAA",
+    "alt": "Brick corner of the building with tall windows",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/corner-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/corner-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/corner-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "bench-rows",
+    "role": "design",
+    "width": 1816,
+    "height": 1362,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJQBOgCBUz4K6AADLM68UoKcaTgJOKhyL503cQ1a8F8/kCB6SStRcMeUIzYRyIPu3N9X5o0EpR6ANoAA=",
+    "alt": "Laboratory benches under ceiling fans and windows",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/bench-rows-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/bench-rows-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/bench-rows-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "front-view",
+    "role": "design",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAcAA4BaJaACdAD8EY2nkWEAAOJ+Y8tSojUAv4sOPa/14NT+C1t1FhGpFtrWnTN+KxtIkSMBK9M/LKZLQAAA",
+    "alt": "Brick front elevation seen across the site",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/front-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/front-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/front-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "side-view",
+    "role": "design",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoQACQAPt1Yo02opSMiNUgBEBuJbAC3AUE7llf4FAVC5onpFYgzXg7zQAD9ytjiQqeb21wc2WCGVYv85A8G15b6hPRVsMw3th3+URHoJhElqEOYrcsHjFo1J3jwnIs2cX5KiJi7c/KYlq9o56fi8uJpXre+f0sWsSzm5sGUScrS1uW266wcE7rytRoWnp36qOPqGxqlBqur/+wUukrSXQfrIMwAAA==",
+    "alt": "Brick side wall of the building",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/side-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/side-view-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "forecourt-view",
+    "role": "design",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoQAAcAA4BaJZACdADWwLWQAP6JjMpgJ9piU5UohIxP1Nl4aoQWFgezApaIJv5/v68zkzySMJBjSqWP2l4Z2BcagICFX4AA",
+    "alt": "Building and forecourt seen from the side",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/forecourt-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/forecourt-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/forecourt-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "corner-elevation",
+    "role": "design",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBACdASoQACQAPu1irU2ppaSiKqwBMB2JQBWGW+Da9Ch0oEaepZEmKGwAAP7e2muTTH9oYyhp90A5m9kSZnaEkw3HzZlcYv5akZ5nOeOsOX7BTkQemsqZL5EaELAbIGeANucFXfn1ua7DTmniR+n0e3nek5RC0ON47L6+vUvAXllepkM3Sd2dOpWGpBCCYJ7afsrUDJ3H6Y9OhaFAU+diQAA=",
+    "alt": "Corner of the brick facade with palms",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/corner-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/corner-elevation-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "foundation-trenches",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACwBQCdASoQACQAPu1kqU6ppaOiKqwBMB2JaACdMuxEKn+O2TnpgIZSlTXkVldv0Xq4ga3fJ5gA/k/I4Qtpxm+3m6K5wJzl2+MloFaGG9aDl2w+AxXAPObXrbxt70/2p3ZNqhF4pJNXuZCScyUmwdtQTwyXWuLK3g28HielWn71+/cGXAiy6QALraItY5OCDu3KkdYVK1jSpPE8YIubAV81Xer6Zbr0FUcZLUP+h4/waTJ1FohrvFcxKm7RG9ycX6e6lcQY+aYGgAAA",
+    "alt": "Foundation trenches dug in red soil",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/foundation-trenches-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/foundation-trenches-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "foundation-blockwork",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBACdASoQACQAPt1apE2opSOiNUgBEBuJQBWGZfiL5zTwzUpr9lMGGoTSgQXAAP7gx8YUGlBuiqBM/ftQiOENqyonMss2H2vkzxJ79Y8fvHzISS2rYVISTl2W6+qWcx8cIfcWVK2vYZafCsK/RHzQ4xpq8QjUwdY/9ijB5U2G66ZAQEjB/ckD99gxYKfrvl2ABBtwk7BjnCNgJAA=",
+    "alt": "Foundation blockwork with backfill",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/foundation-blockwork-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/foundation-blockwork-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "foundation-layout",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQBACdASoQACQAPu1kq04ppaQiKqwBMB2JYwCdMoAG14ngm6+M2xLx6E+ukWbZgAD+9M2XFWbVWz10ynG8csMdIFqgvDM7lSHXbMP1X1gb68+iANkl8asfJlsNnaUWc8AAAA==",
+    "alt": "Foundation walls laid out across the site",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/foundation-layout-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/foundation-layout-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "slab-reinforcement",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoQACQAPu1irU2ppaSiKqwBMB2JZQCw7ywDUiizQ8s77RsAMQhwAPjf1VLaASbwDmO+X38UMLfRe5wERnXpDln6kLlFkgQbmA+XRk9uQAPdt3TmB5gG/Y9mIm4uHjT4o/VE0TV+/bL7vhein2M1qYSomoukkG5HgwAAAA==",
+    "alt": "Steel reinforcement laid for a floor slab",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/slab-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/slab-reinforcement-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "columns",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoQACQAPu1cqE2ppKOiNVgIATAdiWIAnTLjeyhWkkaVc0bVFQoRUAAA/slbe0Nt1t9qDt0JLTfMR11OW1kmMCEVqLYs1PvVNKfnSjAGgSmJi9NJYD/4Ejp41YQzuEJIkn5intOv4f2gY2zdVg25PDRizSW/XwCh+MKY/LS2CX5YzsKpRi/G1IcsxAKrk2pnBohfiQ/SNQYN9fCpv3CbzgMzt/8FTGCZ3mvZQlsDXEBgSDAA",
+    "alt": "Concrete columns rising from the upper floor",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/columns-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/columns-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "truss-fabrication",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAcAA4BaJZQCdAED/4675mkAAP3aru6uGVOsnEe0zR35PYR9K3e9xTCTpFXNizh4aDXuLx6H5XVlmAAAAA==",
+    "alt": "Steel roof trusses being fabricated on the floor",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/truss-fabrication-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/truss-fabrication-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/truss-fabrication-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "roof-trusses",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBACdASoQACQAPt1apE2opSOiNUgBEBuJQBUfNQSmc0BL5/5l+QBQnObBFwoZHLAA972Us+p8/ZU4TnpUQ17l/EhvDhx9Iw7WGFOxYASF8S39dXqiJ6F6sVRaGiu2ywZOw49PwlCKF7QpMQC4sQrBfxHq5cgK+W99OCiEUxVYGaaFxB/XqKtm1GOj7H6DWjUoGiv5q6ZxB3XSr1FOI4lwdHKzhGkzpxCeNqx1abXWD1reAyqoZrtbxyG4BgAA",
+    "alt": "Steel roof trusses installed over the walls",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/roof-trusses-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/roof-trusses-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "roof-trusses-detail",
+    "role": "progress",
+    "width": 1816,
+    "height": 606,
+    "blurDataURL": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoQAAUAA4BaJYwC/OCCbOAA992Q1YwiuK/zjq9DZPnJ2SkiF8yAnxy+6AAAAA==",
+    "alt": "Red steel roof trusses against the sky",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/roof-trusses-detail-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/roof-trusses-detail-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/roof-trusses-detail-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "frame-and-timber",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoQACQAPu1qrVCppaQiqqgBMB2JYgCdOUE68CFYZ0dAQ/Xne1FuPj2sQAD+8F6SGs7SRp9orXJfMl8gL0AyJhLHs1uvlFJP4bA8jvcHAfBorGA97EAzoFjp2lVC6jPBJrn5YA18gtiLGyNnz3R9MoiaxwIXZI9sgo35U8xOpLrhAscE1DMDwGBxffKAAA==",
+    "alt": "Building frame with timber stacked in front",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/frame-and-timber-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/frame-and-timber-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "scaffolding",
+    "role": "progress",
+    "width": 1959,
+    "height": 966,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAgAA4BaJbACdADcOb6vqwAA/NlxBnlKon/mD61VtlJvgs73+5LB3p1LZIJklk7WcbWI5fgRUYQve2PjwtVHbM+gDu5+mS3wAAAA",
+    "alt": "Building wrapped in scaffolding with the roof sheeted",
+    "order": 10,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/scaffolding-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/scaffolding-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "brick-cladding",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAcAA4BaJYwCdAEN5srckgAA9kQb2ldRMsYsR/2mzB0E7HdC+jJNZTYRzc+fOwjJUKCznlYNH8Z/AAA=",
+    "alt": "Brick cladding going up on the facade",
+    "order": 11,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/brick-cladding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/brick-cladding-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/brick-cladding-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-chemical-laboratory",
+    "name": "facade-scaffolding",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAcAA4BaJZQCdACu01TkAP7Q5qcuqdEeQco1KLDlsV+mX2JuqTsXKssLHgKeKG3YJrU+LWzZdI9B3ig/GDFXoAA=",
+    "alt": "Brick facade with scaffolding, during construction",
+    "order": 12,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-chemical-laboratory/facade-scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-chemical-laboratory/facade-scaffolding-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-chemical-laboratory/facade-scaffolding-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "front-elevation",
+    "role": "cover",
+    "width": 2048,
+    "height": 1103,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAkAA4BaJZACdAEffwUdu9lcAP7uOgmFodKctv4cyTOgXiAVjoOsOLXQIo9M5nQDcc0EvjWT8Lycr1d0JeouCTnKZAg4SplHBvG7RkgoAAAA",
+    "alt": "Completed lecture theatre with brick and cream facade",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/front-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/front-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "entrance-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1423,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAQCdASoQAAsAA4BaJbACdH8AGIwAAP7wi9X+eZUSl4Sg+nKIeO/Wf9su0wHwtl9l4UNrJuYpTHMY5WePt4p9igB1kPjyb8SExLxbGGRIPS96zmbzewsh9kqH2pPxjgAAAA==",
+    "alt": "Completed lecture theatre entrance seen across the lawn",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/entrance-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/entrance-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/entrance-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "site-setting-out",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCw7CHU4G1+DP08gAD+1CbGL6qLueelPAv+uVsODuOePFcFv0xyqTAu2uqSXGtLqek2hVOMICI4GTfQ7YSHbAA=",
+    "alt": "Cleared site with trenches set out for foundations",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/site-setting-out-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/site-setting-out-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "slab-reinforcement",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBACdASoQACQAPu1iq04ppaQiKqwBMB2JQBOmXRfqtCEmyIR8u6wZeDIcIAD+W/DlDkTvzLP35cZSkJGi4bwtWdoBk8ZP5nBLjJIdlBSDGaUq38buFhY5m69PotyKwmM4RuTsc4MsNiGLdi7HwQAKlffOUo9E1Bs6W8dogw2lLWvHS3Ozmc3x+hTzFa7J6SFVxKxmQMYfcsctied26CfWyQkTluxqeBl6ZZde9iWt4wAA",
+    "alt": "Steel reinforcement laid for the ground slab",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/slab-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/slab-reinforcement-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "ground-slab",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBQCdASoQACQAPu1mqE8ppaOiKqwBMB2JZQC+aExGOhSmfvwm9aEjZLSFNT0d2PMSQAD+jsXx2/3lciFdlPcrpIw0O2Izx2YYXg1HPHL4MrjnGLYHg3RPHrOBPYdvle+f7dVIkCn2VQ8pNzLHQM01h9ySPk8BILXfgtRZ7pAwPWQNXa19vb0rl6AAAA==",
+    "alt": "Ground slab with blockwork walls around it",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/ground-slab-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/ground-slab-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "blockwork-and-props",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAgCdASoQAAcAA4BaJZgCdH8AGJw4stYIYQAA/fBc9cOzbVnqlyplG9Bdgkt9RfEpA0jogt30g16arvIdOAAA",
+    "alt": "Blockwork and timber props across the site",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/blockwork-and-props-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/blockwork-and-props-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/blockwork-and-props-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "blockwork-walls",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAcAA4BaJQBOgCG4zrZL7KAA4gXZH62wWY2qJb83VV2vFCHAhfVY8OR0xncUAPACpGmiA69inCsmAGvgAA==",
+    "alt": "Blockwork walls rising around the slab",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/blockwork-walls-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/blockwork-walls-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/blockwork-walls-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "upper-blockwork",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAcAA4BaJYwCdAEXtltYPo38AOIGQTOycqmDsJ9CPUKGwZDFqLCLgYNh1sbUEPvjOA/UiIm+zBiwAuUAAA==",
+    "alt": "Upper-level blockwork with starter bars",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/upper-blockwork-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/upper-blockwork-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/upper-blockwork-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "front-wall-rising",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAcAA4BaJZgCdH8AGKve6uR8AAD+xflbpLtVBo1wt21ms0j44bqBr8e1URHXy4iT0jdPw0NjjTH/eL+lOrK8AAA=",
+    "alt": "Front wall rising with window openings",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/front-wall-rising-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/front-wall-rising-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/front-wall-rising-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "frame-from-site",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAcAA4BaJYwCdACC8ACoAPjjMgrH/D6fOpAn+vnnqL1uapF/FajRpsPWsgMCwR6+rJbWPHxJ3WRqAAA=",
+    "alt": "Building frame seen across the site",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/frame-from-site-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/frame-from-site-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/frame-from-site-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "front-elevation-frame",
+    "role": "progress",
+    "width": 2048,
+    "height": 922,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAcAA4BaJQBOgCHwBZQuAAD+6GZ41tW5BkeNWDByUOEZ235LUCQGPggqAS9ANA/g4sytUbQc4YAA",
+    "alt": "Front elevation frame with tall window openings and props",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/front-elevation-frame-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/front-elevation-frame-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/front-elevation-frame-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "roof-timbers",
+    "role": "progress",
+    "width": 2048,
+    "height": 2048,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQABAAA4BaJYgCdAC38SRkqADb/8Qq9FYlCpHR3Fhd4O+uTO1bP5eeB1oyqRIQb1C43OBI/uFqWmpZrNXQspIbtlR6TvtzNKlh6q/LTX5bQAAA",
+    "alt": "Roof timbers over the blockwork walls",
+    "order": 10,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/roof-timbers-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/roof-timbers-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/roof-timbers-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "scaffolding",
+    "role": "progress",
+    "width": 2048,
+    "height": 2048,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAgCdASoQABAAA4BaJZgCdIExGEv+UzSFDTgAAP7W77p72BqBYS97x76bCT1q/2zilEr6iUm7CFvJIWSU/ZjwAKfwC0X55HJhobwYAAA=",
+    "alt": "Building wrapped in scaffolding during construction",
+    "order": 11,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/scaffolding-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/scaffolding-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "bells-lecture-theatre",
+    "name": "steel-roof-trusses",
+    "role": "progress",
+    "width": 2048,
+    "height": 2048,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQABAAA4BaJagCdAC27E+hvNAA/a6cYRWgQHH5WFoQJ3FRlXGkGYe9wVO8vK3jUlhBY9vYi47L2ddi+5LJMwuGkuHRBx+5uuOmkHFNz11L/Ydg7sZ06YE80bvglRV0MAA=",
+    "alt": "Steel roof trusses over the auditorium space",
+    "order": 12,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/bells-lecture-theatre/steel-roof-trusses-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/bells-lecture-theatre/steel-roof-trusses-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/bells-lecture-theatre/steel-roof-trusses-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "casa-victoria",
+    "name": "corner-view",
+    "role": "cover",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAwAA4BaJZACdB2gDZGq1OhKIgAA/t/cg+w7KI3vQz4wheEYwWes48UsCTofrf8pqIzYof1+bJ1gXu+rPLe6XgrMT0KRTkp7EF2DURpCwwuAAAA=",
+    "alt": "3D render of the duplex from the corner, showing the penthouse level",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/casa-victoria/corner-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/casa-victoria/corner-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/casa-victoria/corner-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "casa-victoria",
+    "name": "street-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1365,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAsAA4BaJaACdIExFw4zgAD+xWd0Wuhtlkq0zsp5PePvVizVcvsNnVrmFg6MQh9dtibvGnRE08Hw1cADBfmsbJw7YdGeNxSWTZM+VBE09wAA",
+    "alt": "3D render of the duplex from the street, with cars in front",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/casa-victoria/street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/casa-victoria/street-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/casa-victoria/street-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "casa-victoria",
+    "name": "rear-corner",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoQAAwAA4BaJQBOgBXfXg4wAP7Ul/Vh2UBW2LmN8Ls+IyYa/09Ua34S3m5S8RWDPtZV6aqxNOaUqM+sdhej0Hk0qQ+eyKL8jNFOyspAAAA=",
+    "alt": "3D render of the duplex from the rear corner",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/casa-victoria/rear-corner-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/casa-victoria/rear-corner-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/casa-victoria/rear-corner-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "casa-victoria",
+    "name": "side-elevation",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJaACdAEVL1qdYVwwAP7fp8LhBIfPlKicSkHYXRzXEuFtJi0vlsV4WAkeUBajMTAEzMIAaPzXLpbQe6zwzk+/iWp9FSuYhHwAAA==",
+    "alt": "3D render of the duplex side elevation across the lawn",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/casa-victoria/side-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/casa-victoria/side-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/casa-victoria/side-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "front-elevation",
+    "role": "cover",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAwAA4BaJYwCdACZwsQAAOJ0dIE8CQFYY7uoIzIwvlw3IdgyfMPU+DQceCZuiVTmiEraMYYNAUIGdMEiVa1FgaZCe2YEEawS4AljUgAAAA==",
+    "alt": "3D render of the laboratory's front elevation with landscaped grounds",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "aerial-perspective",
+    "role": "hero",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAAwAA4BaJbACdAYr72jcUdSrAAD+kSr3kmzy2h+qI07A/4tNsc9XOgG54nCF0ObAZXG+gb/zgKda0JFT+dD/RXJogsCivHZJpzsNYudPcP6mwDbnx9lnobzQrQ6UqXsQAA==",
+    "alt": "Aerial 3D render of the laboratory building, car park and landscaping",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/aerial-perspective-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/aerial-perspective-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/aerial-perspective-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "car-park-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAwAA4BaJQBOgCPfbJKOVoAA+5nrpGKZPRt4iQP3gFRDj3LQsm7mKXeXK5uTb5l1D2bHYr+Oo9rKU99F3Y7H+DEZpxtax4+ZLxd1wAA=",
+    "alt": "3D render of the laboratory seen across the car park",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/car-park-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/car-park-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/car-park-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "entrance",
+    "role": "design",
+    "width": 2004,
+    "height": 1503,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAwAA4BaJagCdAYsPwewr6KFAkAA/Z0VTF33nRKXroyjeiiPigX/5slhZpCxr4knb5eTugGL0xpnDn86xJyaJDDilmpq1RU5N+QdAfZGyYj/jCNowAAA",
+    "alt": "3D render of the main entrance and glazed feature window",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/entrance-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/entrance-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/entrance-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "front-approach",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoQAA0AA4BaJaACdAYvhqpLHaAVcAD+J4wNHXp8beGGIhP5et7XtZqoMnW1rUbPsnJmPvpYNip7dUG2YwvqOSoxX8l3eSb0HsmbPR+UTHmXhU+b6J/a32MJYPO6YB1Y9JAAAA==",
+    "alt": "3D render of the front of the building from the access road",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-approach-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-approach-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/front-approach-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "side-corner",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAgCdASoQAA0AA4BaJZACdAYtBzFjauhywAAA/mn2hy/OZJGyT3G4LlROZgOcmbyEo1/z2acA1MrlHcSmE1ScxQjNwyDHoh5P5yuOnUWKxdhZ+5AAAA==",
+    "alt": "3D render of the building's corner, showing the raised roof",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-corner-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-corner-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-corner-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fedpoly-ede-civil-engineering-lab",
+    "name": "side-elevation",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAQCdASoQAA0AA4BaJbACdAYtAAAA/sV253MPAD8TBje4NZikpySQxquuUybksXAsBD6OeuN6kZctTFBOcpG2py4cDxyZ55zQgr6KmJggAA==",
+    "alt": "3D render of the side elevation across the lawn",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/fedpoly-ede-civil-engineering-lab/side-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "administrative-block",
+    "role": "cover",
+    "width": 1280,
+    "height": 720,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJbAAAuXj+tIsgAD+x4JPXW1Lyr9wYSs5n/KsAc+/HJjeZA37gWWcXKDlCG2+Kn6d2HaSdHMkocAA",
+    "alt": "Completed administrative block behind a landscaped lawn",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/administrative-block-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/administrative-block-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "campus-entrance",
+    "role": "hero",
+    "width": 1024,
+    "height": 458,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAcAA4BaJbACdAEOi/fwgAD+kb+mhkUSLkjcaV3HVtPA/hqmiBriSbIDvTV+CxTpxNBEP+GAmeH3cZ+yGdQCSOmuYAAA",
+    "alt": "Campus buildings with red roofs around a landscaped entrance",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/campus-entrance-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/campus-entrance-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "campus-view",
+    "role": "design",
+    "width": 960,
+    "height": 502,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAgAA4BaJZACdAEQTdU9ygAA/ut586j9024NL6kAXYpkYoI7yHL5vRCBru/wkyzeJfP4F2oyJRPD8bkmwcoJK3p3sLkAAAA=",
+    "alt": "Completed campus buildings and landscaped grounds",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/campus-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/campus-view-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "information-centre-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAwAA4BaJbACdAYtfq2TAe08qAD+yYbB4X5kXxN8FEFvecqT/UHthL+P2Hu6WmflKtog3x9WL9padMofvWSRth6kzE8rM3uL6DtDKS7hWR1uNFTOsXFpPWKLJ8AA",
+    "alt": "Two-storey building with its roof on, during construction",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/information-centre-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/information-centre-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/information-centre-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "communal-building-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJagCdAEPgrXB4AAA/vAafntQFLkKKgvwvp0Tr8KWuT9PZGhWo77JpNhinv8+PI4t/wrLmneYJV8EUPNKfBw34AA=",
+    "alt": "Blockwork building frame with stacked timber in front, during construction",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/communal-building-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/communal-building-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/communal-building-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "auditorium-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJbACdAD5gzAAZgAA/miJ2xjH+uxUwp53xlOlDRDitxnfjsp1v39wLNERejj3grOLbLW8xv6fznEIc6bLhFLEAAA=",
+    "alt": "Side of a long blockwork building with an external stair, during construction",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/auditorium-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/auditorium-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/auditorium-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "academic-block-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAwAA4BaJagCdAD6JC22RcmGUADeZx7Nek2IqBUfwOpmjDmCkyVursUvJSZy4+2/uyR9HtA9YjYxlEv2rS1Mkg2ePkfJgIe6uTHXszw0ZsNtFmTcOAAA",
+    "alt": "Two-storey block with its roof on, during construction",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/academic-block-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/academic-block-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/academic-block-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "academic-block-1-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAwAA4BaJQBWABrTj9fgAP7UbfW5iMFP1CdCALRx5ePYjzWV932aaJSANGq2lkNwvGgKz3zQPaEHiRTiFZp0dDy58NB2SUz9wy9QfgAAAA==",
+    "alt": "Two-storey block and porch, with blocks and timber on site",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/academic-block-1-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/academic-block-1-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/academic-block-1-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "academic-block-2-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAwAA4BaJZgCdAYv1ySGQJnl0gAA/uiUvWpltkL7A/P07GKlxEve02Xq2QQYj66gGPhzT4PpF5CU+ZKUnsdVYKUbvM5zqSuDSNPD5fw19PORtAAAAA==",
+    "alt": "Two-storey block with scaffolding, during construction",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/academic-block-2-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/academic-block-2-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/academic-block-2-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "academic-block-4-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJYgC7AD1aZ5NPm+8AP72S7o8cEyGX6VfHHcanVqtkn66oXASIwdNl78cKZ86ebzTUbvOywR8pb71NVm2Ij59PiwEl6oAAAA=",
+    "alt": "Building frame with roof timbers, during construction",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/academic-block-4-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/academic-block-4-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/academic-block-4-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "formwork-and-ramp",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAwAA4BaJbACdAEO70NGjfH4UAAA/miEGzm528Lrb7f7lmwBhB5LLz6KCffCou/cF0ikK9XB4BxDorQm0q0XaPlQctOKQ2gr2jUIxFnA0fgAAAA=",
+    "alt": "Formwork, props and a timber ramp on site during construction",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/formwork-and-ramp-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/formwork-and-ramp-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/formwork-and-ramp-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hallmark-university",
+    "name": "blocks-under-construction",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJZgCdAELzZjNUsAA/vf0dNTFfQvxkqhx+k+lqOo2AmEn9NBu82anYLlDV4x3A4tFfjoqJS8GHn16jXPRNjZAAAA=",
+    "alt": "Two-storey blocks with red roofs, with earthworks in front",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hallmark-university/blocks-under-construction-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hallmark-university/blocks-under-construction-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hallmark-university/blocks-under-construction-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hoslad-office-building",
+    "name": "side-view",
+    "role": "cover",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoQAAwAA4BaJQBOgMXI7YeHQmcbDAAA/vVLEfs+4AjyKRVZCQ/CP2yM73ZDZdlWQa6k42wcl07N6eOcer78RPKWijEZVWGZvDKq7krc5VkX3ROUlGtfLFpAAAA=",
+    "alt": "Multi-storey building frame with blockwork walls, during construction",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hoslad-office-building/side-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hoslad-office-building/side-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hoslad-office-building/side-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "hoslad-office-building",
+    "name": "corner-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAwAA4BaJYwCdAYul2sye+Is6kAA/uvB18zOCMXtgUsfIagmPjXUFMSft29HTEZ+wJu++2a+5cXwOeTW+COvZOfgj2qXIXRH84XHO/YJ0s6EqNzxEY3tpUAAAA==",
+    "alt": "Building frame with blockwork and timber props, seen from the street",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/hoslad-office-building/corner-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/hoslad-office-building/corner-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/hoslad-office-building/corner-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "completed-building",
+    "role": "cover",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAgCdASoQAAwAA4BaJbACdAYtfkyB2Tg28kkgAP72Slp1FH/0VK1haIq0PwBR3eJXQLw4z89T90IqMY6gYu6AoX3qbldEd51mqdSBs9TiO/uy/4mAimPQzk0p7a3xj/V/dVnpSmz/EACBtQAAAA==",
+    "alt": "Completed two-storey building with a yellow facade and signage",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/completed-building-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/completed-building-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/completed-building-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "street-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAQCdASoQAAwAA4BaJagCdAD1UBCAAP7q8fBUOl+DD+9QlQ2eXbbb0NlGAHdIgJd1K8s7kHLU26XMWCiP78wX3VtdC5U3oJKjotmhLuHZs2tQCryksgAA",
+    "alt": "Completed building seen across the road",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/street-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/street-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "entrance",
+    "role": "hero",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoQAAwAA4BaJbACdAEDEmUB5KxagADfwXrMiqBTPdmfyr+f0vzi6q4U0T22hasr0xuJRm6wStUwRAZi3ZWvDRJD4TjOFlLLKpwKrArt/6P8ypUiFH393OPwH35f6quxgnqifrAGRzoB6qAA",
+    "alt": "Front entrance with signage and a red canopy",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/entrance-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/entrance-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/entrance-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "side-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoQAAwAA4BaJbACdAEDdV94nuJ0AAD+7hww0sOz6yeso0eRswx9eXiPBA4diiCglw9qZ1WXl/NU6OWQqZJ9ogW3ei+h1KTmwb0BgkHNa+U5bGHdYS/jYdZ4qBfp6R3gAAA=",
+    "alt": "Completed building seen from the side, with the forecourt",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/side-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/side-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/side-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "dining-area",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAwAA4BaJbACdADcTlxY7yAA/pqSvNSl+kit653C2y79PRXmNwNYAsGj2nsFTmeAUVN+aeYMOXJhNPD6I7PuH7HImFpMjs44DIZ1xRgvtPpdlRu1wmvgAAA=",
+    "alt": "Finished dining area with serving counters",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/dining-area-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/dining-area-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/dining-area-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "interior-hall",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAwAA4BaJYwCw7DwZa78OkYAAP7cN8sFwOHoOGEAHlRoGnGtmrGYO8PXD6ZeW47NvMHqW4sYSQeuJHPQAA==",
+    "alt": "Finished interior hall with a chequered floor",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/interior-hall-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/interior-hall-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/interior-hall-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "rear-annexe",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJZACdA+wAIGoAAD+9hPKktbHfnpJGtfZ9iGyf1XGQiTNH58ZrUV6kGK4itFbwCpaOLbbjiwb/vFa3eTw0zdkkqJuLAAA",
+    "alt": "Single-storey annexe behind the main building",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/rear-annexe-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/rear-annexe-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/rear-annexe-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "car-park",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAwAA4BaJbACdACnVXMcOAD9/CxkN9HVcSGFlVWOCXuw9Hlth53rtGAoKfsja47cjABicFb5CKP6GUygsTLaQaKMnGHJ3VnCHDPH0CO1I0hQRgAAAA==",
+    "alt": "Car park in front of the building",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/car-park-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/car-park-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/car-park-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "rear-stair",
+    "role": "design",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAA4BaJbACdADHmT/WdX4wAAD+63m6zYUE3k/fHL4vcu0weTCosp9CqJaT02Ap4d8PIXFFuZOG1Zimr6poR/X2LvnxW/7P/fbj8tvbTDRhXVF+DSBNqNAAAA==",
+    "alt": "Rear elevation with an external stair",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/rear-stair-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/rear-stair-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/rear-stair-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "ground-slab",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAwAA4BaJYwC7AEOATJclLAA/ucepuNLTeZfWuvatK2YG3LJ3nmn0HRUlRVn3ByMn+M4c2sdc0AA",
+    "alt": "Ground slab with a water tower on site",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/ground-slab-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/ground-slab-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/ground-slab-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "formwork",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQAgCdASoQAAwAA4BaJaACdAEfmqnWOX0qoAAA/mFXPdS0FGQ4wbtOrYZLhhN/vAc7S0Tk2m7sAKj6MfmHyclaCWKNqIhUbFwfh25n7dwH/fngAAA=",
+    "alt": "Timber formwork for the slab",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/formwork-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/formwork-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/formwork-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "slab-reinforcement",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJQBOgMXXql7vRr4sAAD4XiBQ8UcenpCmpALkb7W/zQ1Imw1eAqBJc9PZ91GsaMNNRqHZhTW64doqFe/J8yq5nwe/GSgsXCW0wEoAAAA=",
+    "alt": "Slab reinforcement over timber formwork",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/slab-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/slab-reinforcement-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/slab-reinforcement-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mr-biggs-akobo",
+    "name": "upper-slab",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAwAA4BaJQBOgCGKzhQAAP7gC82w3bSgjXLcjKmdLCPogH4n+aMALPwqxIGTbIZLskoA0rRVtSzIc+EZOU2qmrmAAA==",
+    "alt": "Upper slab reinforcement being tied",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/mr-biggs-akobo/upper-slab-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/mr-biggs-akobo/upper-slab-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/mr-biggs-akobo/upper-slab-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "front-elevation",
+    "role": "cover",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwC/OCByhvyoT7QAAP7XmmcRh5RUiqbv2+sPb69nLdPl04xbbu0NDNA9jgqQGt595pJ6EzPpawX0bJqa7Ku2DId/I2r3Nl4ZU0YX6trlU7gopPqt8+Svrfwtmxu+iycxYQAA",
+    "alt": "Completed building with dark glazing and red accents, behind its front gate",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/front-elevation-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "street-corner-view",
+    "role": "hero",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABUAPu1iqU2ppaQiMAgBMB2JZQCdACHgvd5oh4imij8GWAD+7UdUmXv9xJJ/UOg9wY8rqnDIanpu9RD3mRKkG2leEukYGCY9YyoItT2c79Ye5CioK5Cyh904Lg8fTA11iv8GdICOJLgqNP36gD5cp0+cHH5gaAA=",
+    "alt": "Completed building seen from the street corner",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/street-corner-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/street-corner-view-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "hero-cutout",
+    "role": "hero",
+    "width": 1280,
+    "height": 1299,
+    "blurDataURL": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSHsAAAABcFpt27K8h+7uMgBE1yFco7smWwCqNw6NpokKmUimwgT6+/+uEBETAOyayrUK3Mrc+UMQRIxNufgQrE8NY/UmuG9hAOGX4PuSgI7gHwIH4gIRBKHrYXxTTPqEGd0xm9Ia8QAXYgf2P0EQf64LCGxWg8nsjGb72/mkOQYAVlA4IFoAAABQAgCdASoQABAAA4BaJZwAD42PusZELvJ+vQAA/iTiJj3ewZzymp7XcB1IYM5CwmwwXOAk0MxTG4R7l+3bNI4M3jz2IoLHswzxPhf+Q2oMSuludB9YatSB8AA=",
+    "alt": "Completed Sidi Ayoka’s Place building cut out from its background",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/hero-cutout-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/hero-cutout-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "front-facade",
+    "role": "hero",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBYdgzmrKBEYu0MA7gAA/o9zll8/VGZbqH0WUwgdzPl85cT/yRXS8/bPADDarlTSZolvRz58evc0EzRh1dhfP/L/YIA8ezx2XgZyAODz0yG+gAA=",
+    "alt": "Completed front facade and gate",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/front-facade-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/front-facade-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "street-view",
+    "role": "hero",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQCdAB9Mf9Iqm4YqndWAAP7X9cZV4Hdb0uQkTynI+eKy4E18Sj75D0xzpFdrSQlv1fjAOI0iHNsjesohfP3AM3NuRcash2hXHTS3kd6C6x5RBAguxFw8NaPnAD8BiXQpOkYq4kBOgAAA",
+    "alt": "Completed building seen from the street, with parked cars",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/street-view-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "render-street-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAA0AA4BaJZgCdADjNeFr9dAA/kmdRVjxJpl9Qf3bP11Sbco6YIFTwQ74vz9gxzyld/n1L/XclKo3MvncwFiPXralE0pK87LfXSHeH9PTogWJkScVYQ+DHakjxNTyVVeAAA==",
+    "alt": "3D render of the building from the street, with cars and landscaping",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/render-street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/render-street-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/sidi-ayokas-place/render-street-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "render-front-elevation",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAA0AA4BaJQBOj+ADBwte88oAAPQ/fgsrAn9hG9R0WGWgqAf3KhDMSXnqBI/twjBWi5lcajyaVHgGe8NNAOHsD6enGjqTJtJw15Y34GAAAA==",
+    "alt": "3D render of the front elevation",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/render-front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/render-front-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/sidi-ayokas-place/render-front-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "render-aerial",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAA0AA4BaJZQC7AD7iR8+oAAA/eu68sM4e2EIbwpz7upV4KKRTBnt1/TCGvTCDSlg3qa4+CZAR4FMT0rdoiFe2koYVu5mx+25IAAA",
+    "alt": "Aerial 3D render of the building and the surrounding street",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/render-aerial-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/render-aerial-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/sidi-ayokas-place/render-aerial-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "facade-at-night",
+    "role": "design",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQAFEALZyQoLCoYj/AAAAP7ypStrCr1+RaU1PqIhOb3DTn1Y8bmPKWayvVEZoCS6KC75XbNhOSR3CH0A5naB1rwxJ2bezj21wp60BZ0CXxJUqmtu1pqrVqZXiw5e8B7rSMfm3r7wpZRdSf0l0NpDq9EAAA==",
+    "alt": "Front facade lit at night",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/facade-at-night-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/facade-at-night-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "entrance-at-night",
+    "role": "design",
+    "width": 1280,
+    "height": 963,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJZwCw7DHG9rugxgA/peXGIMH/qXlDPQyl5u2miXyJJzbktDuNJr1qf3tAE80dGp0jhS5jh0p8J5vM4yoBvU36DjcgZ1P9VgAAA==",
+    "alt": "Ground-floor entrance and steps lit at night",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/entrance-at-night-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/entrance-at-night-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "meeting-room",
+    "role": "design",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBOgA3Jo8KytI3NQAP7OcJPuQswVbatuOBIjUCZW/c5uhnfyqg8y7LN6AINM6AbEDvYJhBaJJ4UefunqJp97A21Lwz/ZUgZbbBAAAAA=",
+    "alt": "Finished meeting room with a long table and ceiling lighting",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/meeting-room-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/meeting-room-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "car-park-entrance",
+    "role": "design",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABUAPu1iqU2ppaQiMAgBMB2JZACuHBtmC9K1j8DZdku81AAA/e85NkDNrF9YaBeOf2dUspPjklyfJsJdhJ4uTzjapJcfOM4IczRB0AhqHOGVN09VHQ4PvwhdCMHw4osGFcWnhrY5ux8pyxQMSpei/m7B/cdt0TAAAA==",
+    "alt": "Entrance to the car park with a height-limit sign",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/car-park-entrance-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/car-park-entrance-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "car-park",
+    "role": "design",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZwDCoIk4AB4PbmTd7XQ/TbMcAMlsdVgNVRt1zJZaVJmH+8loqLOQXV6SftHr5NwF3sYAkcPljGNEdtuZFlRONRHtYrEA9sfpUGd4GksjLnD7IexRhBXuwAA=",
+    "alt": "Finished car park with striped columns",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/car-park-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/car-park-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "side-view",
+    "role": "design",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JagCdHIADlhoN8tg+j4IzUlskn0AA/rfkvNvxHstihESLw2ol6ouz3dZwSjDY1E+EN2G9aDSCpBB7zBX/1nr+TVmdZjJk392VWYoNU9sU8uwyNHjLJOU2z81u478NEGTEqJNn37r6I6gQoFdmmwsiv/y45x7mBw4f6Kf+mGYfXPzgP4xmX/x5NXz/+Tfv54Mp/qAAAAA=",
+    "alt": "Completed building seen from the side street",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/side-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/side-view-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "site-excavation",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdMoAC6IU5Ch1wrVE4AP7G9VmqGr4WGYKmaYcgO+McXwxjcoxXImmz6dJd9u9cCSICNyj4+P18t9gCbaBQoMI7WgNMKXN2wJQF37DBMRPVOlb+xxus0ARIYMSv4AA=",
+    "alt": "Excavated site with a pump, between neighbouring buildings",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/site-excavation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/site-excavation-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "foundation-reinforcement",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdMoABSlnNNLBOLaAA+tSUGBvG0TK+SHQtzUc+tTwX1VHy/OwrJ58W2CKq6EMMbBUkRIG4IuwBUFeJedVesjeFHnsPgqLMXzq8+H7ghehd3lfLPdOFJEx7q9AGVLCOPRC2kyaXZzoktluitAAA",
+    "alt": "Reinforcement cages in the foundation pits",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/foundation-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/foundation-reinforcement-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "basement-slab",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJQBOgBu2UhT1jx0AAP6VDBFuJoKcmBO7vcfW2B2zRwHN41mynHZF9Ld2FGegG9CXzMJGPIHmeJdFGknigy9I6A1SfmMKGgAAAA==",
+    "alt": "Basement slab with starter bars along the perimeter",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/basement-slab-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/basement-slab-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/sidi-ayokas-place/basement-slab-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "basement-formwork",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwCdABFD1SRyN6DIAP5yCjfAJX8l0GdUahe5OIb+H3ffUc7l32n0swAQHWQplxm4IU11oWOvgcadPLdqYJ0AV3sYw2l5Y9q3nD9fQFCh808gUiGrH295r93RugfIAzizwWQAAAA=",
+    "alt": "Formwork panels and timber in the basement",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/basement-formwork-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/basement-formwork-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "slab-reinforcement",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwC7AB6UnYwc+Ocg6HQAAPyK837FVzRg63rCX6B8/Y6JGItElyqK2mt7uBLDVQzZWM6ryYLJlRp3ZdkKGFmfbTX9BI22OTTSmhoMWRkAVwAA",
+    "alt": "Steel reinforcement laid on slab formwork",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/slab-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/slab-reinforcement-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "upper-slab-reinforcement",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAwAA4BaJQBOgCHEaEjR4AD+3/RbJ4yPi5nWTG4z2S1nbi9EYbR/wPrKKRnIRaOmculIMb/wUoMEy+lzTgY21s9mwAAA",
+    "alt": "Upper-floor slab reinforcement, with the street skyline behind",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/upper-slab-reinforcement-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/upper-slab-reinforcement-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/sidi-ayokas-place/upper-slab-reinforcement-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "frame-and-props",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBACdASoQACQAPt1Yo02opSMiNUgBEBuJZQDDNCzx7w9GtsmiHewXPU2s7EAA/ow1gQIWobqgkc5xdV3JWfwD9xtUa5ML8Zljfwtu8LH+mpB4qgsg9Pqj4Zi8gPMgfhrMXpl0JwXOhMc144+7EJtTeIjdBuORg9M4nZFjMjzKqgx1SNDINRQ8I4HjgAAA",
+    "alt": "Concrete frame on timber props, seen from the street",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/frame-and-props-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/frame-and-props-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "frame-scaffolding",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBOgBFa5eayCJp1fB4AA/rcgu7YNuEF/F1WZcftjbKtkyfv3Ckaeil5Ac5rQtQnsOsrJ4kPI+KKENCGDw/t9VA7azUwvmIP3QXEm3kMQ/vQGoquxm8fdoXJnDwC9T2dJ879fckacyndaqvkM4GfwbMQE2AAA",
+    "alt": "Building frame with scaffolding, seen from the street",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/frame-scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/frame-scaffolding-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "frame-street-corner",
+    "role": "progress",
+    "width": 1280,
+    "height": 1707,
+    "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwC2yCHOE49puknyEQIAAP5S1id/jJ9zNPvMdfR19Y0AXoxn8ua1HM2bltowNLP9VJtV4urhcG4By/EWcRop5sHvYrWof7azkx00DhQJRnOyAYSzkjwtmgK8Tn3qRi2mSaDl4CZTzIHr9/fwAAAA",
+    "alt": "Building frame rising above the street corner",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/frame-street-corner-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/frame-street-corner-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "cladding-start",
+    "role": "progress",
+    "width": 1280,
+    "height": 2842,
+    "blurDataURL": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQACQAPu1cqE2ppKOiNVgIATAdiWIArABFHm/ibQAL9APO+TqAAP7TdQFvI5a+VG+NSUMi2yrA3sRxlExhEAcmyRNPZ22Rf512MV/2xBDaP4CLe8gg9Sya6UdSuKUlBgR44/VXhv+Wa2G/H0kLT7rnhYyOMUzGLqv2QfZyUfPgAAAA",
+    "alt": "Facade framing and scaffolding during construction",
+    "order": 10,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/cladding-start-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/cladding-start-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "cladding-progress",
+    "role": "progress",
+    "width": 1080,
+    "height": 1080,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQABAAA4BaJQBOj+AB05TBYhYAAPlllScEvg5EQU7237UjyyDUtp6ire5XNaZux7wZxtRIq4Vwzmrk8uuIqiDCgQjnxIh97jFebTZoF3lzOlOx8VSqbPbUesZNoRDGyZadNPgAAAA=",
+    "alt": "Front facade partly clad, with scaffolding on the side",
+    "order": 11,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/cladding-progress-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/cladding-progress-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "facade-nearly-complete",
+    "role": "progress",
+    "width": 1280,
+    "height": 2276,
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JYwCdACKV+yuuMhnY/XfQAP7V5V8a01VPWF1AJcH2ChCXtDHnfwQbhZ1qZUITWHUcUeylTRMLhsnM3nsWphbtNOW5qPQoHztTNliu/KgYHv+ix4zyFohLP+j461CjPYkrCvNPiCSdNl2DUUg0ITkqZAAAAA==",
+    "alt": "Nearly complete facade, with site hoarding in front",
+    "order": 12,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/sidi-ayokas-place/facade-nearly-complete-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/sidi-ayokas-place/facade-nearly-complete-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "street-walkthrough",
+    "role": "video",
+    "width": 1280,
+    "height": 720,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAkAA4BaJYwCdADpAG+PAADODQpq6H+kzJj4lSoMBlNxdM78NlyiuRBnFzl7J/El7rSFrFwQaTxNB3IuyijeeS388PRhH3rZ0obIw8AAAA==",
+    "alt": "3D walkthrough of a multi-storey commercial building with a dark glazed facade, seen from the street with parked cars and landscaping",
+    "order": 1,
+    "srcset": [],
+    "poster": "/media/sidi-ayokas-place/street-walkthrough-poster.webp",
+    "src": "/media/sidi-ayokas-place/street-walkthrough.mp4"
+  },
+  {
+    "slug": "sidi-ayokas-place",
+    "name": "slab-concrete-pour",
+    "role": "video",
+    "width": 720,
+    "height": 1280,
+    "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZQCdAdwBAvtu0XzXhOEYdADya/TB/bRRIOFUbkFQDYDYW0C8hdurRTvZULIFaJLvHukwMCFp2C7vw3xPI+zl/WtoiqwgbMZ0egedz8hOOS9nighKj2peeX8d5X6+BsZolgY0NX/mvwPXaqROjSI3AAA=",
+    "alt": "Site footage of workers pouring and spreading concrete over a reinforced slab, with neighbouring buildings behind the excavation",
+    "order": 2,
+    "srcset": [],
+    "poster": "/media/sidi-ayokas-place/slab-concrete-pour-poster.webp",
+    "src": "/media/sidi-ayokas-place/slab-concrete-pour.mp4"
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "front-approach",
+    "role": "cover",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAwAA4BaJbACdAEfmqG6e746AADOKhNnnLAVTzPvyrNEcQvAdNNv5NnRe4bsDZZ5bRcdx5AljZhvKqjXEKEnAAA=",
+    "alt": "3D render of the Faculty of Law building's front approach",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/front-approach-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/front-approach-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/front-approach-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "render-site-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1152,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAkAA4BaJaACdAYrJlFwYFFIAPjk9Tst3HRDMZm515ObYwPkKE1aaOFNeJF/m2n4guqJhYW8L3qnD9VxXq+jYFCDPCFej7a5qfymRTY+6Z1lAyhcEAW/gAA=",
+    "alt": "3D render of the buildings around a landscaped car park",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/render-site-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/render-site-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/render-site-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "completed-front",
+    "role": "hero",
+    "width": 1000,
+    "height": 564,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAkAA4BaJQBOj+AQT5H5S5FMAAD+thM//jktG96SNZ5tIqgodZWQMXNzpVlfOIg1XtikSBmJzUGfEydMD2BShdI48NRwYoTfELtCKrJwAAAA",
+    "alt": "Completed Faculty of Law building behind a new car park",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/completed-front-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/completed-front-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "completed-side",
+    "role": "hero",
+    "width": 1000,
+    "height": 564,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAkAA4BaJYwCdAEWzun1UoAA/tYknn0fCFOSWsugc4a5pCqCIQS9P0Pu3hk3jvNo5dnidBu63ujq15IdSVcebdF7XQAh+PsfaErAxkhQAA==",
+    "alt": "Completed building seen from the side of the car park",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/completed-side-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/completed-side-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "render-aerial",
+    "role": "design",
+    "width": 2048,
+    "height": 1152,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAkAA4BaJbACw/f/gdGt1vywAAD4W1aLIUvVRm0OW8/6qaDQeQDmdp3YzpSafdtObAJGOyYZir8rzwJlDIvWKlZ2L/t6D+iwPQ/gqj7YujLThMAH2iAAAAA=",
+    "alt": "Aerial 3D render of the site, buildings and car park",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/render-aerial-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/render-aerial-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/render-aerial-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "render-street-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1152,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAkAA4BaJYwCdIDZGBn9XeQAAP7oTRa0NfHtSWylPRlNBipMWzEw6WGiDrI5/wR8exgtR3hJjn0JqEAAAA==",
+    "alt": "3D render of the buildings seen from the road",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/render-street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/render-street-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/render-street-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "render-side",
+    "role": "design",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJaACdAEfmMj+ZAAAzioTebZ0gFEnnrPFHLgyFxluLDjKw1bEVNA11FZp5FaX889hL6QWKPS6MIxqqDxewAAA",
+    "alt": "3D render of the building's side elevation",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/render-side-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/render-side-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/render-side-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "render-corner",
+    "role": "design",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAgCdASoQAAwAA4BaJZgCdH8AgrzAK97LyAPt2AD2vtPtdd8ViRB+tSoT5no511COwqmlI3FHHWXfQG+GXvDKuYQIztiHcZmOVnOATOxjm46BPfTXYFrs1uUyY8AA",
+    "alt": "3D render of the building's corner",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/render-corner-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/render-corner-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/render-corner-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "library-render-front",
+    "role": "design",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJQBOgCIGURgUcwAA/maKm7dtQiCSqaE5SeskcoRpqI9WHhsMGjKYiG3DJFwq2mDLWOAAAAA=",
+    "alt": "3D render of the library front elevation",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/library-render-front-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/library-render-front-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/library-render-front-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "library-render-side",
+    "role": "design",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAwAA4BaJQBOgBMtBkcvwAD+Zo1lmc9zgpgLRFLPJQGv7gPu7qLOntkJ8k9ddiI5Ma9xqQ7bAq/MKgUmfe1q+QfIkJo9XqIAAA==",
+    "alt": "3D render of the library from the side",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/library-render-side-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/library-render-side-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/library-render-side-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "library-render-rear",
+    "role": "design",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJQBOgCGvBi6nAAD+1wfllc5wtnRZxet7ip65pcdaZR6OGlgL3RR1zD3qS1ew7q33gqPfGZB6TZKQAAA=",
+    "alt": "3D render of the library rear with its ramp",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/library-render-rear-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/library-render-rear-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/library-render-rear-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "moot-court-render",
+    "role": "design",
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJZACdAEfmcRkRmugAP62AtYKfFgI1D+59oRFjhsHrENMtd8bOoX/EQsFByKHvkdeGxNPF7OUS4puyF8Z2jjB1IgAAA==",
+    "alt": "3D render of the moot court from the side",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/moot-court-render-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/moot-court-render-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/unilorin-faculty-of-law/moot-court-render-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "moot-court-completed",
+    "role": "design",
+    "width": 1000,
+    "height": 564,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAkAA4BaJaACdGuAAkKFjtAA/ueaMduDzvaEihvPPdHMM3bitxY55sg2rkiBoYIY40nYuUdfNeHiAgGUN2CXMw/cYd+uAAA=",
+    "alt": "Completed moot court building",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/moot-court-completed-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/moot-court-completed-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "moot-court-entrance",
+    "role": "design",
+    "width": 1080,
+    "height": 810,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAgCdASoQAAwAA4BaJaACdEf/gfMMdzcH+mEAAP60KyvGCRFaxA4EagRfU32DoaSS4rUaJXj6xwVnc4aEc1sst3+e3gyR6znhE7pyVtv+vS/rXYwCfsZr4AAAAA==",
+    "alt": "Completed entrance with yellow walls and grey fins",
+    "order": 10,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/moot-court-entrance-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/moot-court-entrance-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "moot-court-side",
+    "role": "design",
+    "width": 1080,
+    "height": 810,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJaACdADdl0vqVstAAP7e3IvobWS7HoexC4jrp3+24QA66MXbJb9jZimzjETex319V/NP5DYf8Zn4GjeusOmu00v3YAAA",
+    "alt": "Completed building with yellow walls seen from the side",
+    "order": 11,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/moot-court-side-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/moot-court-side-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "completed-buildings",
+    "role": "design",
+    "width": 1000,
+    "height": 564,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAkAA4BaJQBOgCHIz1XqAAD+4M5HSRlNyNXhxapB9/rDEJmU1kcXXbhbVZBR8VLHs3tWKLCw7rzw9XeErSqLijAAfIU1Ao2MBtEMAAA=",
+    "alt": "Completed buildings around the new car park",
+    "order": 12,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/completed-buildings-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/completed-buildings-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "early-frame",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAQCdASoQAAwAA4BaJZgCdADwHXUAAP7D8MgM27l115wySSc964ZZ+EZEr3JKBeEoFa7a+QLYVHlpSwAAAA==",
+    "alt": "Building frame rising on a cleared site",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/early-frame-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/early-frame-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "frame-and-props",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJZgCdAEO9fuoAAD+7a3FZTNPXEI0sfudrq0fq2XUi2zaNLbDFIswfFmYMnVXo81p5fSU7+BtDuFj30EbuQu60JYb8AAA",
+    "alt": "Concrete frame on timber props",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/frame-and-props-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/frame-and-props-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "formwork",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJYgCdAEWyzGbwfegAN5hzcE7xr8wS0PgzpCddm1kMhXWBmJhq+X75axwnnhnB5VK4NVzRgb2BNJtlV2Ry8pAMhSmdDhIAAA=",
+    "alt": "Formwork and timber props on the upper level",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/formwork-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/formwork-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "front-scaffolding",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoQAAwAA4BaJQBOgB86pRcAAPy0LPpmH4lyERyUb0hj7ievxa6I4+GqGuNVKNfnBQHNLMDc9GCqA5wrJupNu6uuJTm0AAAA",
+    "alt": "Front elevation with scaffolding",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/front-scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/front-scaffolding-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "roof-structure",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJQBOgB4KYj6UyMEAAPKhekHUyXNS+B0riXIIM+X5rJwh1buSUyvXUYenUt3A35vWEIVl9eN2bQokbVrU17Q1ZdThdVqGAAA=",
+    "alt": "Roof structure over the blockwork hall",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/roof-structure-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/roof-structure-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "facade-rendering",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAwAA4BaJYgCdADy+JejEAD+34XyA5mWN6jzGTOdf+xSEGdYd63bKq8mSgVlnkgfr1OUMDCyh57AoCOHzDkAAAA=",
+    "alt": "Rendered facade with scaffolding",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/facade-rendering-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/facade-rendering-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "roofed-block",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJQBOgCFfm678kAAA/ugAUQTQUYaoFN1xhlIL3awOzVujjQIS+p/cIJ89IR4bN/hg8ampBG56mrQk2JAAAA==",
+    "alt": "Two-storey block with its roof on, wrapped in scaffolding",
+    "order": 7,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/roofed-block-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/roofed-block-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "block-and-water-tower",
+    "role": "progress",
+    "width": 1032,
+    "height": 774,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAwAA4BaJYgCdADwhISkLTM4AP5pBd0DG5LZb6nO56Qymjy4pTG+qY5Y2/tG0WwWZBHnKkPa227Y8fILc7dkY/KAAA==",
+    "alt": "Building in scaffolding beside a steel water tower",
+    "order": 8,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/block-and-water-tower-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/block-and-water-tower-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "front-in-scaffolding",
+    "role": "progress",
+    "width": 1080,
+    "height": 810,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAwAA4BaJagCdAEOul7MAAD+1RU0yTNvc0oUMwmxYgcGNOcdVDiZL79GdvZsJDEFmO6HS96A9inrjDm7IeitBDU4AA==",
+    "alt": "Front elevation in scaffolding",
+    "order": 9,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/front-in-scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/front-in-scaffolding-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "corner-in-scaffolding",
+    "role": "progress",
+    "width": 1080,
+    "height": 810,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJZACdAEQQ1Z/NgAA/uJWSzNZhywFIsZmQedBph7Mpq/zCUC9JfEQTwYiwSmzUKlPU6/UAiRmxeARRk4UdDTaNmAAAA==",
+    "alt": "Building corner wrapped in scaffolding",
+    "order": 10,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/corner-in-scaffolding-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/corner-in-scaffolding-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "finishing-works",
+    "role": "progress",
+    "width": 1040,
+    "height": 780,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAwAA4BaJZwC7ADpIlfreCGcgAD+79fAjIHZ06AvHo1YeGNMhvqLtV+SLLjyTJ5gl0Rop5Vva6oSvsPikWrFGLDlEk1TsiAAAA==",
+    "alt": "Finishing works on the front entrance",
+    "order": 11,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/finishing-works-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/finishing-works-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "unilorin-faculty-of-law",
+    "name": "external-works",
+    "role": "progress",
+    "width": 774,
+    "height": 1032,
+    "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQCdACK5/r8S2700u4AA/luCbpbblc7Xo/tA/VPoIY8HniutuY39VV6794oFpd9pCR/q2m/wAa0tSGkaSlXYvixatG3vF4+b9q/n/IjDwQ3j4tAAAA==",
+    "alt": "External works in front of the completed building",
+    "order": 12,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/unilorin-faculty-of-law/external-works-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/unilorin-faculty-of-law/external-works-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "completed-building",
+    "role": "cover",
+    "width": 1080,
+    "height": 810,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAwAA4BaJZACw7Cwj0BAAPxcTir6Vx+Cn4Di0F5IjMvY61d7cLNYhtrfhVu1htZS5Lr3BIGr3ySewJhije/G03y/pC/c8AA=",
+    "alt": "Completed building with a blue glass facade",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/completed-building-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/completed-building-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "street-view",
+    "role": "hero",
+    "width": 640,
+    "height": 640,
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwAgCdASoQABAAA4BaJQBOj+AQVZgkVZSjiuwQAP7rxExZ5RHQu7rnqi7oC/9QcZu6NdDqf29J5Wn1+2uVDbmbjt37ebB3CpNcEjxqPXwpCX5pml4QhA+hOUvi+ukf7TCulszpUls+KZZoAwsQnzu1EpDvWAAA",
+    "alt": "Completed glass-fronted building seen from the street",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/street-view-640.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "store-interior",
+    "role": "design",
+    "width": 2048,
+    "height": 1152,
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAkAA4BaJZQAAxQEKnQoAP3vasMZLYDHTXlyPkosGVgMBNfq9siTQQZHS9hROMj+mcCAAAA=",
+    "alt": "Finished retail interior with chequered floor and lit ceiling",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/store-interior-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/store-interior-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/store-interior-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "store-aisles",
+    "role": "design",
+    "width": 2048,
+    "height": 1152,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJZQAAjswbYdYmADym9BeuMnUAuIeMRrvBINY9qAs9JbrT/642nJIzFrGXz3zr0b6hyZ3xOf+sBb8sAAAAA==",
+    "alt": "Finished retail interior with display counters",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/store-aisles-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/store-aisles-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/store-aisles-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "first-floor-props",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAwAA4BaJYwC7AC2qCcgAP7UXjX59xeHhqInbDUmTDmWgi/3yX85H+5G4EgmHQry3bP6jmh5elPUkd6AgsLEANIAAA==",
+    "alt": "Concrete frame on timber props during construction",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/first-floor-props-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/first-floor-props-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/first-floor-props-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "frame-from-road",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJYwCdAENpd489qAA/uq0IFawBFOoszsXFRogiBfie5GJa34NywP6YnxxdXrHylMGBeq2Vg4ibjiMtgjSKyE3KAA=",
+    "alt": "Concrete frame seen from the road",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/frame-from-road-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/frame-from-road-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/frame-from-road-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "upper-floors",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAwAA4BaJYgCdAEfh1HuvW9bgAD+8EDZsYYdIV79XY0yDi7WamgyMWFlUWWdDX1iM62TML841y1MJ9nMYCQy8wwMnx8ds4/ra5M5gAA=",
+    "alt": "Upper floors rising with scaffolding",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/upper-floors-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/upper-floors-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/upper-floors-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "curved-frame",
+    "role": "progress",
+    "width": 2048,
+    "height": 1536,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAwAA4BaJZQAD5SxemwULBTQ4wQA/uKVO1q4G3D5ioyeudTjc8075eDd8WrIENRNLhADAtcUdG6iMe2HZk2LQBDA+6nOCUXPAQ4HSs8ufe4IAAA=",
+    "alt": "Curved concrete frame on timber props",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/curved-frame-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/curved-frame-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/curved-frame-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "frame-wrapped",
+    "role": "progress",
+    "width": 2048,
+    "height": 1150,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABwAgCdASoQAAkAA4BaJYwC7AYsZzBolRcpud0UAP7oqJlLCNJAnlMznc/vu++xDw8atrk8Li4ghunMohTqP+5RRrmMn4e9vHCKPWUMzzsZ4ZGlJ6oKAbMSvkyCItaAAAA=",
+    "alt": "Multi-storey frame wrapped for cladding",
+    "order": 5,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/frame-wrapped-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/frame-wrapped-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/westgate-mall/frame-wrapped-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "westgate-mall",
+    "name": "frame-complete",
+    "role": "progress",
+    "width": 1280,
+    "height": 2276,
+    "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOmUAS2QwSRffXNL5pe2Y8QOIAA/uCrldioqvzKBfj2S1qRd5S1M8OLWE1n6Uun12KiH22t5RymTuufNWvhR2i0kZ/RJ051lUTxonHEYdulpdfHpfDrCl2JtH2PVjeStG0diaCl9JT8hO4YUEI/EM34vOSfcDT1wBq2T0/JXWSeHkt3PX4AW2E8IImbzMZ0i2hFTaeAAA==",
+    "alt": "Multi-storey frame with scaffolding seen from the road",
+    "order": 6,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/westgate-mall/frame-complete-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/westgate-mall/frame-complete-1280.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "front-elevation",
+    "role": "cover",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAQCdASoQAA0AA4BaJZgCdAYq1F5JomAA+GHppxLNPDkfGr0fhAxHEL1oRbMb3djwzFbI0zvQ+L9yFPhWvYqBTU9H/4v0igzoaq68q6/DtkAkST++JR8Va9JVgxZzSOsFT+eS2YjiXj+xZE1Yig2quz4AAA==",
+    "alt": "3D render of the front elevation of the twin duplex, with cars parked on the paved forecourt",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/front-elevation-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/front-elevation-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/front-elevation-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "forecourt-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1639,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAA0AA4BaJagCdADSFF7SuoAAAPjfxIYLBa8o+ZJBaP5ZMGNJraUL2ULfI5ZT271nLp+QG4eQ8IRdWzJ0TyBbEzsxCYKRucb5LQuxRydHFFNMi7SpBNa0+tLbQAAA",
+    "alt": "3D render of the duplex from the side of the paved forecourt, with trees and parked cars",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/forecourt-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/forecourt-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/forecourt-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "street-view",
+    "role": "hero",
+    "width": 2048,
+    "height": 1555,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoQAAwAA4BaJQBOgBQ1ajwAAPRIxfyMFxA2JFrMdwujCQ0LDx2cyPPGmDhQ2n66rOGkZOHYtkDACcL74rBm9nDgGkDQ4afHMEQ/oZ1wfnzj9V1NUt/rgAAA",
+    "alt": "3D render of the duplex seen from the street, behind its perimeter fence and gate",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/street-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/street-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/street-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "corner-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAA0AA4BaJYgCdADiTPYtuwAA4id/J0p/IgqT3XbZkrbk2oSZcdD7Mr3Sw8mfLXExT0kLsepl5FYkUD9gepXidnds4hN5o22NmBGE20/+OchYepEKJodI6CkYbMEB3BSQAA==",
+    "alt": "3D render of the duplex from a corner of the forecourt, showing the angled roof forms",
+    "order": 1,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/corner-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/corner-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/corner-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "aerial-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1638,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAA0AA4BaJbACw7Eemwqv4m3tHLAA/oQaLvuld49i7XwNVpeH2uie0Yxps5tXVyzFy9tUd2hjasU+u0gpxU5NC0BakCNKImnHM750y+tlZoiW+kywr9H6igUFpNQH0AAAAA==",
+    "alt": "Aerial 3D render of the duplex and its paved compound",
+    "order": 2,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/aerial-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/aerial-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/aerial-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "approach-view",
+    "role": "design",
+    "width": 2048,
+    "height": 1312,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAoAA4BaJZQCw7EeZ3vDXPsAAP5JnURziBaxsqrY+4rui53zVkve3ou40RZA/78w5GdnMrCKi2ItU9lD9/PFvbiHZJx4Snqj1z8AAAA=",
+    "alt": "3D render of the duplex from the access road",
+    "order": 3,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/approach-view-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/approach-view-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/approach-view-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "concept-board",
+    "role": "design",
+    "width": 1448,
+    "height": 1086,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJaQAAujZeB6r0gAAAP7yL/FHi+0RPINkkhDQ+6axUzuYk4cbBnwTOe4jGi6gDJKXf+JD80OH5ZRoyWbTkjJVr3zaZ+YrECXgAA==",
+    "alt": "Design concept board with sketches of the elevation and the wing-shaped roof form",
+    "order": 4,
+    "srcset": [
+      {
+        "w": 640,
+        "src": "/media/wings-of-shelter/concept-board-640.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/media/wings-of-shelter/concept-board-1280.webp"
+      },
+      {
+        "w": 2048,
+        "src": "/media/wings-of-shelter/concept-board-2048.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wings-of-shelter",
+    "name": "duplex-walkthrough",
+    "role": "video",
+    "width": 1280,
+    "height": 720,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAQCdASoQAAkAA4BaJYwC7ABU2cAA/spl7AIcvQOyN6+5Nc5CxshBmzBm+qN2Z2blWFrHVnrv7bTFq0HrpXVVPKCbuHxgAAA=",
+    "alt": "3D walkthrough of the duplex, with its angled roofs and green and grey facade, from the access road to the paved forecourt",
+    "order": 1,
+    "srcset": [],
+    "poster": "/media/wings-of-shelter/duplex-walkthrough-poster.webp",
+    "src": "/media/wings-of-shelter/duplex-walkthrough.mp4"
+  }
+]

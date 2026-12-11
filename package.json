@@ -1,0 +1,46 @@
+{
+  "name": "prolinks-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "npm run cms:pull",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "cms:pull": "tsx --env-file-if-exists=.env.local scripts/cms/pull.ts",
+    "media:prepare": "tsx scripts/media/prepare.ts",
+    "media:images": "npm run media:prepare && tsx scripts/media/build-images.ts",
+    "media:video-prepare": "tsx scripts/media/prepare-video.ts",
+    "media:video": "tsx scripts/media/build-video.ts",
+    "media:og": "tsx scripts/media/build-og.ts",
+    "audit": "tsx scripts/audit/html.ts",
+    "video:compress": "tsx scripts/video/compress.ts"
+  },
+  "dependencies": {
+    "embla-carousel-react": "^8.6.0",
+    "lenis": "^1.3.30",
+    "lucide-react": "^1.85.0",
+    "motion": "^14.14.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@sanity/image-url": "^2.2.0",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "node-html-parser": "^9.0.7",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "type": "module"
+}

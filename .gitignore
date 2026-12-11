@@ -1,0 +1,45 @@
+# Raw media (≈1.6 GB) — never committed. Generated output lives in public/media/.
+media-source/
+# Pipeline scratch (HEIC conversions, curation thumbnails)
+.media-cache/
+
+# Dependencies and builds
+node_modules/
+.next/
+out/
+.vercel/
+
+# Env
+.env*
+!.env.example
+
+# OS / editor
+.DS_Store
+*.log
+
+# From the create-next-app scaffold (spec 01)
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+/coverage
+/build
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+
+# Lighthouse output (spec 20)
+.lighthouse/
+
+# Sanity Studio build output and cache (spec 22)
+studio/dist/
+studio/.sanity/
+
+# Local-only reference material (owner decision, 2026-12-11): the source PDFs hold
+# personal registration numbers, and the design templates are third-party. Both stay
+# on disk for the AI workflow (AGENTS.md) but are never pushed.
+context/source/
+context/design-templates/

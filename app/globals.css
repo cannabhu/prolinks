@@ -1,0 +1,130 @@
+@import "tailwindcss" source(none);
+
+/* Scan only the code. Tailwind otherwise reads every non-gitignored file, including context/*.md. */
+@source "../app";
+@source "../components";
+@source "../content";
+@source "../lib";
+
+/* Design tokens. The single source of truth is context/ui-context.md. Light only. */
+@theme {
+  --color-brand: #D66C17;
+  --color-ink: #000000;
+  --color-on-brand: #2B1405;
+  --color-copy: #5C5C5C;
+  --color-copy-subtle: #969696;
+  --color-surface: #F2F2F2;
+  --color-base: #FFFFFF;
+
+  --font-display: var(--font-montserrat);
+  --font-sans: var(--font-poppins);
+}
+
+@layer base {
+  html {
+    background: var(--color-base);
+    color: var(--color-ink);
+  }
+
+  body {
+    @apply font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand text-on-brand;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    /* The server can't know the preference, so this fixes the pre-hydration frame. */
+    [data-reveal] {
+      opacity: 1 !important;
+      transform: none !important;
+      clip-path: none !important;
+    }
+  }
+}
+
+/* View transitions (spec 19). Opacity and translate only; total time stays at or below 400ms. */
+::view-transition {
+  pointer-events: none;
+}
+
+/* The header stays put while page content slides. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+::view-transition-old(.nav-forward) {
+  --slide-offset: -60px;
+  animation:
+    150ms cubic-bezier(0.22, 1, 0.36, 1) both vt-fade reverse,
+    400ms cubic-bezier(0.22, 1, 0.36, 1) both vt-slide reverse;
+}
+::view-transition-new(.nav-forward) {
+  --slide-offset: 60px;
+  animation:
+    210ms cubic-bezier(0.22, 1, 0.36, 1) 150ms both vt-fade,
+    400ms cubic-bezier(0.22, 1, 0.36, 1) both vt-slide;
+}
+::view-transition-old(.nav-back) {
+  --slide-offset: 60px;
+  animation:
+    150ms cubic-bezier(0.22, 1, 0.36, 1) both vt-fade reverse,
+    400ms cubic-bezier(0.22, 1, 0.36, 1) both vt-slide reverse;
+}
+::view-transition-new(.nav-back) {
+  --slide-offset: -60px;
+  animation:
+    210ms cubic-bezier(0.22, 1, 0.36, 1) 150ms both vt-fade,
+    400ms cubic-bezier(0.22, 1, 0.36, 1) both vt-slide;
+}
+
+/* Untyped navigations: a soft crossfade, no movement. */
+::view-transition-old(.page-fade) {
+  animation: 150ms ease-out both vt-fade reverse;
+}
+::view-transition-new(.page-fade) {
+  animation: 210ms ease-out 150ms both vt-fade;
+}
+
+::view-transition-group(.morph) {
+  animation-duration: 400ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes vt-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes vt-slide {
+  from {
+    translate: var(--slide-offset);
+  }
+  to {
+    translate: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}
