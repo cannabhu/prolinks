@@ -419,7 +419,8 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - Real logo and favicon (`app/icon.svg` is a temporary orange "P")
 - ~~Sanity account and development project~~ done (2026-12-10, project `t1er9yms`, Studio deployed)
 - Production Sanity account and project (then re-run the import; see 24 in In Progress)
-- Editors to invite in the Studio, and the Studio address and a help contact for the editor guide (spec 25)
+- Redeploy the Studio (`npm run deploy` in `studio/`) so editors get the spec 25 GPS check; it isn't live until then
+- Editors to invite in the Studio, and the Studio address and help contacts for `docs/editor-guide.md` (its TODOs; spec 25)
 - Hosting choice for spec 26 (Vercel Hobby is non-commercial; Vercel Pro or a free host that allows commercial use)
 
 ## Environment Variables
@@ -436,14 +437,16 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - The site is static only: no DB, auth, API routes or contact form.
 - Images are rendered with a plain `<img srcset>` in `media-image.tsx` at 640, 1280 and 2048. Since spec 24 the URLs point at the Sanity image CDN (`fit=max`, `auto=format`, `q=74`); before that they were pre-generated WebP in `public/media/`. `next/image` optimization is not used, which keeps hosting cost-free and predictable.
 - Content comes from Sanity through a build-time snapshot (spec 24), so the site stays fully static with no token and no runtime fetching. A publish needs a rebuild (spec 26 wires the webhook).
+- Uploads are treated as public from the moment they are uploaded: the Sanity CDN serves originals byte-for-byte (verified 2026-12-11). So GPS is caught three ways (spec 25): the Studio blocks publishing a photo or poster with GPS, `npm run cms:audit` checks every file (videos too) before a deploy, and `npm run assets:prune` deletes replaced files. One detector (`scripts/cms/gps.ts`) serves the Studio and the audit.
 - Testimonials and client logos are built but hidden behind `flags.showTestimonials` and `flags.showClientLogos` (both `false`).
 - Design templates are a third-party concept and are used for layout and style only.
 
 ## Session Notes
 
 - The method and spec log are in `../first-generator/projects/prolinks-spec-log.md`.
-- Git (2026-12-11): initial commit pushed to the public GitHub repo `cannabhu/prolinks`, branch `main`. By the owner's decision, `context/source/` (the PDFs hold a COREN registration number) and `context/design-templates/` (third-party) are gitignored: they exist only on the owner's machine, so a fresh clone can't run the "read the source material" steps in AGENTS.md.
+- Git (2026-12-11): initial commit (`1467094`) pushed to the public GitHub repo `cannabhu/prolinks`, branch `main`. Since then: `d58deb9` (spec 25 written, tracker), `969fc31` (spec 25 built). Commits are made only when the owner asks; each is pushed to `origin/main`. By the owner's decision, `context/source/` (the PDFs hold a COREN registration number) and `context/design-templates/` (third-party) are gitignored: they exist only on the owner's machine, so a fresh clone can't run the "read the source material" steps in AGENTS.md.
 - Tailwind v4 auto-detects class names in every non-gitignored file, including `context/*.md`, so the example classes in `ui-context.md` (`bg-yellow-400`, `text-gray-600`) end up in the CSS bundle. Fixed in spec 20: `app/globals.css` uses `@import "tailwindcss" source(none);` with `@source` for the app folders.
 - `getRelatedProjects` follows spec 02 exactly, so it can return `mr-biggs-akobo`, whose copy is all `TODO` (for example, it appears in Westgate Mall's related list). Spec 16 decided: related cards include it and show title, location and sector only.
+- `.cms-audit-cache.json` (gitignored) holds the audit's GPS result per asset id. It is local: a fresh clone downloads every file once on its first `npm run cms:audit` (about 51 MB today). Delete it, or pass `-- --fresh`, to check everything again.
 - ffmpeg 9.1 (Homebrew, installed by the owner) provides ffprobe and libx264. sharp's prebuilt binaries can't decode HEIC, so spec 03 converts HEIC with macOS `sips` first.
 - Media sources that need originals or replacements are listed under 03 → Weak media. Add them to Human Inputs if the owner agrees.
