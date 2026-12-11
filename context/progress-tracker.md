@@ -4,11 +4,12 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Phase
 
-- Phase 7: CMS (Sanity). The site now reads projects and media from Sanity (spec 24 Phase A, 2026-12-11). Spec 24 Phase B is on hold until the content is in the production Sanity project. Deploy is spec 26.
+- Phase 7: CMS (Sanity). The site reads projects and media from Sanity (spec 24 Phase A, done and confirmed in the browser 2026-12-11). Spec 24 Phase B is on hold until the content is in the production Sanity project. Spec 25 is written and waiting for the go-ahead. Deploy (with the publish webhook) is spec 26.
 
 ## Current Goal
 
-- 24-cms-site-integration: Phase A done and confirmed in the browser. Next, the content moves to the owner's production Sanity project (see Next Up). Only after that: Phase B (delete the local pipeline), with an initial commit first.
+- 25-cms-audit-and-guide: build it once the owner approves (`cms:audit`, `assets:prune`, the Studio GPS check, `docs/editor-guide.md`).
+- In parallel, owner items: the Studio checks for specs 22 and 23, the production Sanity account, and the hosting choice for spec 26.
 
 ## Roadmap
 
@@ -35,10 +36,10 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - [x] 19-page-transitions-polish
 - [x] 20-performance-a11y-pass
 - [x] 21-seo-metadata
-- [ ] 22-cms-studio
-- [ ] 23-cms-import
+- [ ] 22-cms-studio (built and deployed; the owner's Studio walk-through is left)
+- [ ] 23-cms-import (run 2026-12-10, `import:verify` passes; the owner's Studio check is left)
 - [ ] 24-cms-site-integration (Phase A done 2026-12-11; Phase B on hold)
-- [ ] 25-cms-publish-flow
+- [ ] 25-cms-audit-and-guide (spec written 2026-12-11; the webhook moved to 26)
 - [ ] 26-deploy
 
 ## Completed
@@ -337,18 +338,16 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
   - Done: `types/content-values.ts` (plain `SECTORS`, `PROJECT_STATUSES`, `MEDIA_ROLES`; `types/content.ts` builds its Zod enums from them, values unchanged); `studio/` package (`package.json` pinned to `sanity@^7`, React `^19.3.1`, styled-components `^6.7.0`; `sanity.cli.ts`, `sanity.config.ts`, `structure.ts`, `schemaTypes/{project,media,validation,index}.ts`, `tsconfig.json`, `.env.example`); root `tsconfig.json` excludes `studio`, `eslint.config.mjs` ignores `studio/**`. Root `typecheck`, `lint` and `build` pass.
   - Owner installed `studio/` and created the Sanity project (id in `studio/.env`). Studio `typecheck` and `build` pass. Fix: Sanity 7 types slug rules with `SlugValue` (`_type: 'slug'` required), so the slug validators drop their `{ current?: string }` generic.
   - Owner deployed the Studio; `deployment.appId` (`ncz38wsvepulggty6co8lsob`) is in `sanity.cli.ts`.
-  - Not done yet: the owner's walk through the Check When Done items in the Studio, and inviting editors.
-  - Correction found while writing spec 23: the hero limit should be 1–5 (`ROLE_LIMITS.hero` in `build-images.ts`; `sidi-ayokas-place` has 5 with `hero-cutout`), not 1–4. Spec 23 step 1 fixes it.
+  - Left for the owner: the Check When Done walk-through in the Studio, and inviting editors (on the Free plan every editor is an Administrator).
+  - Correction (fixed in spec 23): the hero limit is 1–5, not 1–4 (`sidi-ayokas-place` has 5 with `hero-cutout`).
   - Sanity 7.0.0 (released 2026-12-08) needs Node ≥ 22.21 and React ≥ 19.3.1; the site pins React 19.3.0, hence the separate package. Free plan (checked on sanity.io/pricing 2026-12-10): 20 seats (Administrator and Viewer roles only), 2 public datasets, 10k documents, 100 GB assets, 100 GB bandwidth/month, 250k API / 1M CDN requests, 2 GROQ webhooks, no overage (blocked at the cap).
   - Schema decisions: images store only the `lqip` metadata (never `location` / `exif`) and no original filename; video limit is 2 per project (the video layout fits two); the slug can't change after publishing (async validation against the published document, since `readOnly` can't tell drafts of new and published documents apart); `number` gets the next free value on create and must be unique.
-
-## Next Up
-
-- 23-cms-import (approved and built 2026-12-10; not run against Sanity yet).
+- 23-cms-import (built and run 2026-12-10). Into the development project `t1er9yms`; it runs again for the production project.
   - Built: hero limit fixed to 1–5 (shared `MEDIA_LIMITS` / `ALT_LENGTH` / `API_VERSION` moved to `studio/schemaTypes/constants.ts`, which has no imports, so scripts don't load the Studio); `studio/scripts/source-content.ts` (loads and checks the current content), `import-projects.ts` (`npm run import`, `--dry-run`, `--force`), `verify-import.ts` (`npm run import:verify`); `paths` `@/*` → `../*` in `studio/tsconfig.json` so `content/projects.ts` type-checks there.
   - Checked: Studio `typecheck` and `build` pass; root `typecheck` and `lint` pass. The checks alone (run with `tsx`, local files only) find 0 problems: 11 projects, 146 media entries, 149 files, 50.8 MB.
   - Run (2026-12-10): the owner ran the dry run, `npm run import` and `npm run import:verify`. Rechecked afterwards: `import:verify` passes (11 projects, 146 media entries); a second dry run lists all 11 as "skip (exists)"; an unauthenticated query to the public API CDN (`production`) returns 11 projects, 149 assets (one per file, no duplicates) and 0 drafts.
   - Left for the owner (in the Studio): all 11 listed in `number` order; each opens with no validation errors (small-image warnings expected); `sidi-ayokas-place` shows 5 hero images with `hero-cutout` marked "Home page only" and 2 videos that play. Also the spec 22 Check When Done walk-through.
+  - Deviations: ids are `project-<slug>` (an id with `.` is private in Sanity). Existing assets are found by `sha1hash` before uploading, so re-runs upload nothing and report them as reused. `--force` also deletes a leftover draft of a replaced project, so the Studio shows the replaced version.
 - 24-cms-site-integration, Phase A (built 2026-12-11). The site reads every published project from Sanity at build time; images, posters, videos and share images are served by `cdn.sanity.io`. Nothing was deleted.
   - **Owner decision (2026-12-11): keep the local images and the import scripts.** The content will be moved to a production Sanity account, and `public/media/`, `content/projects.ts`, the curation, the manifest, `scripts/media/` and `studio/scripts/` are the source for that import. Phase B waits until the production import is done and verified.
   - Built: `scripts/cms/{pull,schema}.ts` (`npm run cms:pull`, also `prebuild`; `tsx --env-file-if-exists=.env.local` works with tsx 4); committed snapshot `content/cms.generated.json`; `@sanity/image-url@^2.2.0` (dev only; `createImageUrlBuilder` named export); `types/content.ts` (`ProjectSlugSchema` is a kebab string, `number` has no max, new `GeneratedMediaSchema` with CDN-only URLs, any `data:image/` blur, `homeOnly`, `og`; `CmsSnapshotSchema`); `lib/projects.ts` (`assertUnique`), `lib/media.ts` (`getMediaPick`), `lib/project-media.ts` (`homeOnly`), `lib/home.ts` (skips bad tiles with a warning), `lib/seo.ts` (`og` URL); hero, about-teaser, stats, sectors and about-intro use `getMediaPick`; preconnect to `cdn.sanity.io` in `app/layout.tsx`; `scripts/video/compress.ts` (`npm run video:compress`); `SANITY_PROJECT_ID` / `SANITY_DATASET` in `.env.example` and the root `.env.local` (current project `t1er9yms`, `production`).
@@ -368,8 +367,13 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
     - `video:compress` on a copy of a raw portrait clip: 3.0 MB → 0.3 MB at crf 28, 720×1280 H.264 High, yuv420p, 30 fps, no audio stream, moov first, no metadata, poster 720×1280; the input is unchanged. The over-25 MB retry path was not run (it would take minutes per clip).
     - Lighthouse mobile (one run each, `next start`): `/` 84, LCP 4.4 s; `/work` 87, LCP 4.1 s; `/work/sidi-ayokas-place` 90, LCP 3.6 s; CLS 0 on all. Spec 20 final: 83 / 84 / 81, LCP 4.8 / 4.5 / 5.3 s. No `.mp4` and no local `/media/` request on load.
   - Browser check: the owner confirmed everything works (2026-12-11): home hero cut-out, a project page (slider, gallery, lightbox), `sidi-ayokas-place` videos, and the `/work` filters.
-  - **Moving to the production Sanity project (later):** set `SANITY_STUDIO_PROJECT_ID` in `studio/.env` (and `deployment.appId` in `studio/sanity.cli.ts` if the Studio is redeployed there), then in `studio/`: `npm run import -- --dry-run`, `npm run import`, `npm run import:verify`; set `SANITY_PROJECT_ID` in the root `.env.local` (and later on the host), run `npm run cms:pull`, and rebuild. Editors added in the old project must be re-invited. Then Phase B, after an initial commit.
-- 23-cms-import deviations: ids are `project-<slug>` (an id with `.` is private in Sanity). Existing assets are found by `sha1hash` before uploading, so re-runs upload nothing and report them as reused. `--force` also deletes a leftover draft of a replaced project, so the Studio shows the replaced version.
+  - **Moving to the production Sanity project (later):** set `SANITY_STUDIO_PROJECT_ID` in `studio/.env` (and `deployment.appId` in `studio/sanity.cli.ts` if the Studio is redeployed there), then in `studio/`: `npm run import -- --dry-run`, `npm run import`, `npm run import:verify`; set `SANITY_PROJECT_ID` in the root `.env.local` (and later on the host), run `npm run cms:pull`, and rebuild. Editors added in the old project must be re-invited. Then Phase B (the initial commit it needed exists since 2026-12-11).
+
+## Next Up
+
+- 25-cms-audit-and-guide: spec written (2026-12-11), waiting for the owner's go-ahead. Needs `exifr@^7` installed at the root and in `studio/`. Renamed from 25-cms-publish-flow: the webhook needs the host's deploy hook, so it moved to 26. Verified while writing it: the Sanity CDN serves an asset's original bytes (sha1 matched) for a plain URL whose `Accept` header includes the file's type, so EXIF location in an uploaded photo is public even if it is never published.
+- Production Sanity project (owner): create it, then follow "Moving to the production Sanity project" under 24 above. Afterwards, spec 24 Phase B.
+- 26-deploy: needs the hosting choice. Includes the publish webhook (moved from 25) and setting `SANITY_PROJECT_ID` / `SANITY_DATASET` on the host.
 
 ## Open Questions
 
@@ -385,7 +389,7 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - **Bells laboratory.** The raw folder is named "The Bells Science Laboratory". It is assumed to be PDF 07 "Chemical Laboratory" (the team bio also mentions "COLNAS Laboratory B"). Confirm.
 - **MR Biggs Akobo.** Which state, and what are the role, client and description? The only source is the folder name.
 
-- **Slow simulated LCP (spec 20).** Performance is 81–87 on the key pages (target 90) because `Reveal` renders hidden (`opacity:0`) in the server HTML until hydration. Options: make the hidden start state CSS-only so it paints before JS (and keep the animation), or render above-the-fold reveals visible. Both change animation behavior, so this needs an owner decision.
+- **Slow simulated LCP (spec 20).** Performance is 84–90 on the key pages since spec 24 (81–87 at spec 20; target 90) because `Reveal` renders hidden (`opacity:0`) in the server HTML until hydration. Options: make the hidden start state CSS-only so it paints before JS (and keep the animation), or render above-the-fold reveals visible. Both change animation behavior, so this needs an owner decision.
 - **JS over 200 KB gzipped (spec 20).** Every page is 202–238 KB (`/work` was 264 KB until spec 24 moved its filter helpers out of `lib/work.ts`, which had been bundling the content data). The floor is the framework (`/contact` 201.9 KB). `/work` adds about 52 KB for Motion `layout` and `AnimatePresence` in the filter reflow; `/` adds about 34 KB (the carousel). Reducing it needs a bigger change (for example a CSS-only filter transition).
 - ~~Home "Read more" link text (spec 20)~~ changed to "Read more about us" in spec 21.
 - **Missing 640→1280 tier (spec 20).** "Properly size images" reports savings above 50 KB on `/`, `/work` and the project page because phones at about 1.75× DPR need about 650 px, just over the 640 file. A 960 tier would fix it, but the scope limits rule it out here.
@@ -404,7 +408,9 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - Client-logo files and permission to use them before `flags.showClientLogos` is turned on
 - Production domain (set `NEXT_PUBLIC_SITE_URL`)
 - Real logo and favicon (`app/icon.svg` is a temporary orange "P")
-- Sanity account: run `npx sanity login`, create the project (spec 22 step 5), choose the Studio hostname, and list editors to invite
+- ~~Sanity account and development project~~ done (2026-12-10, project `t1er9yms`, Studio deployed)
+- Production Sanity account and project (then re-run the import; see 24 in In Progress)
+- Editors to invite in the Studio, and the Studio address and a help contact for the editor guide (spec 25)
 - Hosting choice for spec 26 (Vercel Hobby is non-commercial; Vercel Pro or a free host that allows commercial use)
 
 ## Environment Variables
@@ -417,10 +423,10 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 
 ## Architecture Decisions
 
-- The repo is separate from first-generator. Raw media lives in the gitignored `media-source/<slug>/`, and generated media is committed in `public/media/<slug>/`.
+- The repo is separate from first-generator. Raw media lives in the gitignored `media-source/<slug>/`. The legacy generated media is still committed in `public/media/<slug>/` (no longer used by the site; removed in spec 24 Phase B).
 - The site is static only: no DB, auth, API routes or contact form.
 - Images are rendered with a plain `<img srcset>` in `media-image.tsx` at 640, 1280 and 2048. Since spec 24 the URLs point at the Sanity image CDN (`fit=max`, `auto=format`, `q=74`); before that they were pre-generated WebP in `public/media/`. `next/image` optimization is not used, which keeps hosting cost-free and predictable.
-- Content comes from Sanity through a build-time snapshot (spec 24), so the site stays fully static with no token and no runtime fetching. A publish needs a rebuild (spec 25 wires the webhook).
+- Content comes from Sanity through a build-time snapshot (spec 24), so the site stays fully static with no token and no runtime fetching. A publish needs a rebuild (spec 26 wires the webhook).
 - Testimonials and client logos are built but hidden behind `flags.showTestimonials` and `flags.showClientLogos` (both `false`).
 - Design templates are a third-party concept and are used for layout and style only.
 
@@ -428,7 +434,7 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 
 - The method and spec log are in `../first-generator/projects/prolinks-spec-log.md`.
 - Git (2026-12-11): initial commit pushed to the public GitHub repo `cannabhu/prolinks`, branch `main`. By the owner's decision, `context/source/` (the PDFs hold a COREN registration number) and `context/design-templates/` (third-party) are gitignored: they exist only on the owner's machine, so a fresh clone can't run the "read the source material" steps in AGENTS.md.
-- Tailwind v4 auto-detects class names in every non-gitignored file, including `context/*.md`, so the example classes in `ui-context.md` (`bg-yellow-400`, `text-gray-600`) end up in the CSS bundle. This is harmless but adds bytes. Fix it in spec 20 by scoping sources (`@import "tailwindcss" source(none);` plus `@source` for `app/`, `components/`, `content/`), and update spec 01's "exactly" rule for `globals.css` when that happens.
+- Tailwind v4 auto-detects class names in every non-gitignored file, including `context/*.md`, so the example classes in `ui-context.md` (`bg-yellow-400`, `text-gray-600`) end up in the CSS bundle. Fixed in spec 20: `app/globals.css` uses `@import "tailwindcss" source(none);` with `@source` for the app folders.
 - `getRelatedProjects` follows spec 02 exactly, so it can return `mr-biggs-akobo`, whose copy is all `TODO` (for example, it appears in Westgate Mall's related list). Spec 16 decided: related cards include it and show title, location and sector only.
 - ffmpeg 9.1 (Homebrew, installed by the owner) provides ffprobe and libx264. sharp's prebuilt binaries can't decode HEIC, so spec 03 converts HEIC with macOS `sips` first.
 - Media sources that need originals or replacements are listed under 03 → Weak media. Add them to Human Inputs if the owner agrees.

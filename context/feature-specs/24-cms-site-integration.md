@@ -32,7 +32,7 @@ The work has two phases with a checkpoint between them. **Phase B deletes files,
 
 1. Pull script: `scripts/cms/pull.ts` (`npm run cms:pull`)
    - Query `https://<projectId>.api.sanity.io/v2026-12-01/data/query/<dataset>` with `perspective=published`.
-     - Use the live API, not `apicdn`, so a build started by a publish webhook (spec 25) never reads a cached, stale result. That is one request per build.
+     - Use the live API, not `apicdn`, so a build started by a publish webhook (spec 26) never reads a cached, stale result. That is one request per build.
    - The query asks for `project` documents ordered by `number`, with:
      - every copy field
      - `slug.current`
@@ -152,7 +152,7 @@ The work has two phases with a checkpoint between them. **Phase B deletes files,
 
 - No visual or layout changes, and no new sections. Pages must match the baseline except for image URLs.
 - No runtime fetching, API routes, tokens or `next/image`. The site stays fully static.
-- No webhook or audit script (spec 25). No change to company, team or site copy, which stays in code.
+- No webhook (spec 26) or audit script (spec 25). No change to company, team or site copy, which stays in code.
 - Never modify `media-source/`.
 
 ## Check When Done

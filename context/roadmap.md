@@ -120,14 +120,14 @@ Added 2026-12-10 so staff can add portfolios (photos and videos) without code. A
   - Layer: content
   - Depends on: 23
   - Defers to later: publish → rebuild (25)
-- **25-cms-publish-flow**: Sanity webhook → host deploy hook, `cms:audit` (GPS, sizes, alt), editor guide.
+- **25-cms-audit-and-guide**: `cms:audit` (GPS in originals, sizes, alt, picks, unused assets, Free-plan use), `assets:prune` in `studio/`, a Studio check that blocks GPS photos, and the editor guide `docs/editor-guide.md`. The publish webhook moved to 26 (it needs the host's deploy hook).
   - Layer: infra
-  - Depends on: 24, and the host chosen in 26
+  - Depends on: 24
   - Defers to later: none
 
 ## Phase 8 — Launch
 
-- **26-deploy**: host project (Vercel Hobby is non-commercial: use Pro, or a free host that allows commercial use), analytics, production check of contact links, deploy hook for spec 25, domain hookup (TODO).
+- **26-deploy**: host project (Vercel Hobby is non-commercial: use Pro, or a free host that allows commercial use), analytics, production check of contact links, domain hookup (TODO), and the publish flow: a Sanity webhook (filter `_type == "project"`, create / update / delete, published only; the Free plan allows 2) calling the host's deploy hook, then the editor guide's "Publish and go live" section updated.
   - Layer: infra
   - Depends on: 21, 24
   - Defers to later: none
