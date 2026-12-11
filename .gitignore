@@ -43,3 +43,6 @@ studio/.sanity/
 # on disk for the AI workflow (AGENTS.md) but are never pushed.
 context/source/
 context/design-templates/
+
+# cms:audit GPS results by asset id (spec 25)
+.cms-audit-cache.json

@@ -12,7 +12,8 @@
     "deploy": "sanity deploy",
     "typecheck": "tsc --noEmit",
     "import": "sanity exec scripts/import-projects.ts --with-user-token --",
-    "import:verify": "sanity exec scripts/verify-import.ts --with-user-token"
+    "import:verify": "sanity exec scripts/verify-import.ts --with-user-token",
+    "assets:prune": "sanity exec scripts/prune-assets.ts --with-user-token --"
   },
   "dependencies": {
     "react": "^19.3.1",

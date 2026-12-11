@@ -11,6 +11,18 @@ Give Prolinks staff what they need to add portfolios safely, and give the develo
 
 **Change from the roadmap:** the publish webhook (Sanity → host deploy hook) moves to spec 26. It needs the host's deploy hook URL, and the host is chosen in spec 26. Everything here depends only on spec 24.
 
+> **Status (2026-12-11):** built; the automatic checks pass (results in `progress-tracker.md`). The owner's end-to-end GPS test in the Studio and the guide's read-through are left.
+>
+> Deviations made while building:
+> - exifr can't read WebP (the "WebP" in What to Install was wrong). `scripts/cms/gps.ts` takes the `EXIF` chunk out of a WebP itself and hands the TIFF block to exifr. It also searches XMP text for GPS in any image format.
+> - Only JPEG is read from its first 256 KB. Every other format is downloaded whole: WebP keeps EXIF after the image data, and HEIC can point anywhere.
+> - MP4 location is searched only inside the `moov` box (metadata, never compressed media), for the `©xyz` and `loci` boxes and the Apple location key. This avoids chance matches in the video stream.
+> - One shared detector, `scripts/cms/gps.ts`, is used by the audit and by the Studio (which imports it from the repo root, as it does `types/content-values.ts`). So `exifr` is installed only at the root, not in `studio/`.
+> - exifr's ESM build (which Vite uses) has only named exports, and its UMD build (which Node uses) has only a default export. `gps.ts` takes `gps` from whichever one is present.
+> - An unused file that carries GPS is a **warning**, not info: it is still public.
+> - New `scripts/cms/client.ts`: the project, dataset and query helper moved out of `pull.ts` so the audit shares it. `cms:pull`'s behavior and output are unchanged.
+> - HandBrake 1.10+ copies location in "Passthru Common Metadata" (Summary tab). The guide says to turn it off.
+
 ## Why GPS matters (verified 2026-12-11)
 
 - Sanity keeps every uploaded file as it is, and the CDN serves it byte-for-byte.

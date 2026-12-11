@@ -1,9 +1,7 @@
 // npm run cms:pull (also runs before every `npm run build`)
 // Reads every published project from Sanity and writes content/cms.generated.json,
-// the snapshot that lib/projects.ts and lib/media.ts read. Reads the live API, not the
-// CDN, so a build started by a publish never sees a stale result. One request per run.
-// Needs SANITY_PROJECT_ID and SANITY_DATASET (the root .env.local, or the host's build env).
-// No token: the dataset is public and only published documents are read.
+// the snapshot that lib/projects.ts and lib/media.ts read. One request per run, to the
+// live API (see ./client.ts for the project, dataset and why there is no token).
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -19,6 +17,7 @@ import {
   type MediaWidth,
   type Project,
 } from "../../types/content";
+import { dataset, projectId, query } from "./client";
 import {
   PROJECTS_QUERY,
   RawProjectSchema,
@@ -30,7 +29,6 @@ import {
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const OUT_FILE = path.join(ROOT, "content/cms.generated.json");
-const API_VERSION = "v2026-12-01";
 
 /** The same tiers as the old local pipeline (scripts/media/build-images.ts). */
 const WIDTHS = [640, 1280, 2048] as const satisfies readonly MediaWidth[];
@@ -39,37 +37,12 @@ const QUALITY = 74;
 const POSTER_WIDTH = 1280;
 const OG = { width: 1200, height: 630, quality: 82 } as const;
 
-// --- Config ------------------------------------------------------------------
-
-function env(name: string): string {
-  const value = process.env[name]?.trim();
-  if (!value) {
-    throw new Error(
-      `${name} is not set. Add it to .env.local (see .env.example), or to the host's build environment variables.`,
-    );
-  }
-  return value;
-}
-
-const projectId = env("SANITY_PROJECT_ID");
-const dataset = env("SANITY_DATASET");
 const builder = createImageUrlBuilder({ projectId, dataset });
 
 // --- Fetch -------------------------------------------------------------------
 
 async function fetchProjects(): Promise<unknown[]> {
-  const url = new URL(`https://${projectId}.api.sanity.io/${API_VERSION}/data/query/${dataset}`);
-  url.searchParams.set("query", PROJECTS_QUERY);
-  url.searchParams.set("perspective", "published");
-  url.searchParams.set("returnQuery", "false");
-
-  const response = await fetch(url, { headers: { Accept: "application/json" } });
-  if (!response.ok) {
-    const body = await response.text();
-    throw new Error(`Sanity query failed: ${response.status} ${response.statusText}\n${body.slice(0, 500)}`);
-  }
-  const json: unknown = await response.json();
-  return z.object({ result: z.array(z.unknown()) }).parse(json).result;
+  return z.array(z.unknown()).parse(await query(PROJECTS_QUERY));
 }
 
 // --- Validate ----------------------------------------------------------------

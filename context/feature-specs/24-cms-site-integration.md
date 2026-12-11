@@ -131,7 +131,8 @@ The work has two phases with a checkpoint between them. **Phase B deletes files,
    - `content/projects.ts`, `content/media-curation.ts` and `content/media.generated.json`
    - `scripts/media/`: all of it
    - the `media:*` npm scripts and the `sharp` dev dependency
-   - `studio/scripts/{import-projects,verify-import,source-content}.ts`, their npm scripts and the `paths` entry in `studio/tsconfig.json` (spec 23 is done; the files stay in git history)
+   - `studio/scripts/{import-projects,verify-import,source-content}.ts`, their npm scripts and the `paths` entry in `studio/tsconfig.json` (spec 23 is done; the files stay in git history). Keep `studio/scripts/prune-assets.ts` and `npm run assets:prune` (spec 25).
+   - `sharp` is still removed. Keep `exifr`: `scripts/cms/gps.ts` (the audit and the Studio check) uses it.
    - Keep the `media-source/` and `.media-cache/` lines in `.gitignore`. The raw files stay on disk, untouched.
 
 10. Docs

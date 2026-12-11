@@ -4,11 +4,11 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Phase
 
-- Phase 7: CMS (Sanity). The site reads projects and media from Sanity (spec 24 Phase A, done and confirmed in the browser 2026-12-11). Spec 24 Phase B is on hold until the content is in the production Sanity project. Spec 25 is written and waiting for the go-ahead. Deploy (with the publish webhook) is spec 26.
+- Phase 7: CMS (Sanity). The site reads projects and media from Sanity (spec 24 Phase A, done and confirmed in the browser 2026-12-11). Spec 24 Phase B is on hold until the content is in the production Sanity project. Spec 25 is built (2026-12-11); the owner's Studio test and guide read-through are left. Deploy (with the publish webhook) is spec 26.
 
 ## Current Goal
 
-- 25-cms-audit-and-guide: build it once the owner approves (`cms:audit`, `assets:prune`, the Studio GPS check, `docs/editor-guide.md`).
+- 25-cms-audit-and-guide: the owner runs the GPS test in the Studio (deploy the Studio first: `npm run deploy` in `studio/`), reads `docs/editor-guide.md`, and fills its TODOs (Studio address, contacts).
 - In parallel, owner items: the Studio checks for specs 22 and 23, the production Sanity account, and the hosting choice for spec 26.
 
 ## Roadmap
@@ -39,7 +39,7 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - [ ] 22-cms-studio (built and deployed; the owner's Studio walk-through is left)
 - [ ] 23-cms-import (run 2026-12-10, `import:verify` passes; the owner's Studio check is left)
 - [ ] 24-cms-site-integration (Phase A done 2026-12-11; Phase B on hold)
-- [ ] 25-cms-audit-and-guide (spec written 2026-12-11; the webhook moved to 26)
+- [ ] 25-cms-audit-and-guide (built 2026-12-11; the owner's Studio test and guide read-through are left)
 - [ ] 26-deploy
 
 ## Completed
@@ -368,10 +368,19 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
     - Lighthouse mobile (one run each, `next start`): `/` 84, LCP 4.4 s; `/work` 87, LCP 4.1 s; `/work/sidi-ayokas-place` 90, LCP 3.6 s; CLS 0 on all. Spec 20 final: 83 / 84 / 81, LCP 4.8 / 4.5 / 5.3 s. No `.mp4` and no local `/media/` request on load.
   - Browser check: the owner confirmed everything works (2026-12-11): home hero cut-out, a project page (slider, gallery, lightbox), `sidi-ayokas-place` videos, and the `/work` filters.
   - **Moving to the production Sanity project (later):** set `SANITY_STUDIO_PROJECT_ID` in `studio/.env` (and `deployment.appId` in `studio/sanity.cli.ts` if the Studio is redeployed there), then in `studio/`: `npm run import -- --dry-run`, `npm run import`, `npm run import:verify`; set `SANITY_PROJECT_ID` in the root `.env.local` (and later on the host), run `npm run cms:pull`, and rebuild. Editors added in the old project must be re-invited. Then Phase B (the initial commit it needed exists since 2026-12-11).
+- 25-cms-audit-and-guide (built 2026-12-11). Renamed from 25-cms-publish-flow: the webhook needs the host's deploy hook, so it moved to 26. Found while writing the spec: the Sanity CDN serves an asset's original bytes (sha1 matched) for a plain URL whose `Accept` header includes the file's type, so EXIF location in an uploaded photo is public even if it is never published.
+  - Built: `scripts/cms/gps.ts` (shared GPS detector), `scripts/cms/audit.ts` (`npm run cms:audit`), `scripts/cms/client.ts` (moved out of `pull.ts`; pull output unchanged), `studio/scripts/prune-assets.ts` (`npm run assets:prune`), `rejectGps` in `studio/schemaTypes/validation.ts` (on cover, hero, design, progress and poster images), editor-guide pointers in the alt text and cover descriptions, `docs/editor-guide.md`, `exifr@^7.1.3` (root dev dependency only), `.cms-audit-cache.json` in `.gitignore`. Deviations are listed at the top of the spec.
+  - Checks (2026-12-11), all passed:
+    - GPS detector against real files: all 46 raw JPEGs in `media-source/` that macOS reports with a location are found, and no others. 0 of the 17 HEIC and 15 raw MP4s have location (also 0 by macOS and ffprobe). 0 in the 389 files in `public/media/`.
+    - GPS detector against made-up test files, each with location: JPEG, HEIC, PNG and WebP (EXIF), JPEG with XMP only, MP4 with `©xyz`, `loci`, and the Apple location key. All found; clean copies of each pass. exifr's ESM build (what the Studio bundles) gives the same result as Node.
+    - `npm run cms:audit`: 0 errors, the 23 expected small-image warnings (UNILORIN 18, Hallmark 2, Westgate 2, Sidi Ayoka's 1), no alt-text or pick warnings, 149 files checked (50.8 MB downloaded). A second run downloads nothing; `--fresh` downloads again; an unknown option is refused. Exit 0. Free plan: 0.05 GB, 160 documents.
+    - Error paths (a GPS result planted in the cache, and a pick and a previous-work image renamed in a copy of the snapshot, both restored): 2 GPS errors naming project, field and image with the fix, both pick warnings in `getMediaPick` / `getPreviousWorkTiles` wording, exit 1.
+    - `npm run assets:prune` (dry run): 149 files, 0 unused; `--min-age-hours 0` the same; an unknown option is refused. `--delete` not run (nothing to delete).
+    - Root `typecheck`, `lint`, `build`, `audit`; Studio `typecheck` and `build`. The Studio bundle includes the detector and the error message.
+  - Not checked here (owner): the GPS test in a deployed Studio (spec Check When Done 1–7), whether resized CDN URLs keep EXIF, a phone MP4 with location, `assets:prune` with a draft-only upload, and the editor guide's read-through. The phone and HandBrake steps were checked against current vendor documentation (Apple, Google Pixel, Samsung, HandBrake 1.10 docs), not on devices.
 
 ## Next Up
 
-- 25-cms-audit-and-guide: spec written (2026-12-11), waiting for the owner's go-ahead. Needs `exifr@^7` installed at the root and in `studio/`. Renamed from 25-cms-publish-flow: the webhook needs the host's deploy hook, so it moved to 26. Verified while writing it: the Sanity CDN serves an asset's original bytes (sha1 matched) for a plain URL whose `Accept` header includes the file's type, so EXIF location in an uploaded photo is public even if it is never published.
 - Production Sanity project (owner): create it, then follow "Moving to the production Sanity project" under 24 above. Afterwards, spec 24 Phase B.
 - 26-deploy: needs the hosting choice. Includes the publish webhook (moved from 25) and setting `SANITY_PROJECT_ID` / `SANITY_DATASET` on the host.
 

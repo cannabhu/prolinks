@@ -1,5 +1,6 @@
 import { getPublishedId, type SanityDocument, type ValidationContext } from "sanity";
 
+import { fetchOriginal, findGps } from "../../scripts/cms/gps";
 import { API_VERSION, KEBAB_CASE, MAX_VIDEO_BYTES, MIN_IMAGE_WIDTH } from "./constants";
 
 export { API_VERSION, KEBAB_CASE } from "./constants";
@@ -79,6 +80,36 @@ export async function validateVideoFile(value: unknown, context: ValidationConte
     return `This video is ${mb} MB. The limit is 25 MB: compress it first (see the editor guide).`;
   }
   return true;
+}
+
+/** GPS result per asset id for this Studio session. An asset's content never changes for its id. */
+const gpsChecks = new Map<string, Promise<boolean | undefined>>();
+
+/**
+ * Blocks publishing a photo whose original carries GPS location. Sanity serves the original to
+ * anyone with its URL, so the location would be public. Downloads the photo once per session
+ * (only the head for JPEG). If it can't be checked (still uploading, offline), it passes:
+ * `npm run cms:audit` checks again before a deploy.
+ */
+export async function rejectGps(value: unknown, context: ValidationContext): Promise<true | string> {
+  const ref = assetRef(value);
+  if (!ref) return true;
+  let check = gpsChecks.get(ref);
+  if (!check) {
+    check = (async () => {
+      const client = context.getClient({ apiVersion: API_VERSION });
+      const asset = await client.fetch<{ url?: string; mimeType?: string } | null>(`*[_id == $id][0]{ url, mimeType }`, {
+        id: ref,
+      });
+      if (!asset?.url || !asset.mimeType) return undefined;
+      const bytes = await fetchOriginal(asset.url, asset.mimeType);
+      return (await findGps(bytes, asset.mimeType)).gps;
+    })().catch(() => undefined);
+    gpsChecks.set(ref, check);
+  }
+  const hasGps = await check;
+  if (hasGps === undefined) gpsChecks.delete(ref); // try again on the next validation run
+  return hasGps ? "This photo has GPS location in it. Remove the location (see the editor guide) and upload it again." : true;
 }
 
 /** Once published, the slug (part of the page address) cannot change. */

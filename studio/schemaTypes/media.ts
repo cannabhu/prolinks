@@ -1,6 +1,6 @@
 import { defineField, defineType, type ImageOptions } from "sanity";
 import { ALT_LENGTH } from "./constants";
-import { requireAsset, validateMediaName, validateVideoFile, warnIfSmall } from "./validation";
+import { rejectGps, requireAsset, validateMediaName, validateVideoFile, warnIfSmall } from "./validation";
 
 // Media items of a project. Each has `alt` (what is visible) and `name` (a stable
 // key that `content/home.ts` and `content/seo.ts` use to pick an image).
@@ -13,7 +13,7 @@ const altField = defineField({
   title: "Alt text",
   type: "string",
   description:
-    "Describe only what is visible, for people who can't see the image. For example: Completed front facade and gate.",
+    "Describe only what is visible, for people who can't see the image. For example: Completed front facade and gate. More examples in the editor guide.",
   validation: (rule) => rule.required().min(ALT_LENGTH.min).max(ALT_LENGTH.max),
 });
 
@@ -38,6 +38,7 @@ export const projectImage = defineType({
   preview: imagePreview,
   validation: (rule) => [
     rule.custom((value) => requireAsset(value, "an image")),
+    rule.custom(rejectGps),
     rule.custom((value) => warnIfSmall(value)).warning(),
   ],
 });
@@ -62,6 +63,7 @@ export const heroImage = defineType({
   preview: imagePreview,
   validation: (rule) => [
     rule.custom((value) => requireAsset(value, "an image")),
+    rule.custom(rejectGps),
     rule.custom((value) => warnIfSmall(value)).warning(),
   ],
 });
@@ -85,7 +87,7 @@ export const projectVideo = defineType({
       type: "image",
       description: "A still frame shown before the video plays. Use the same shape (landscape or portrait) as the video.",
       options: IMAGE_OPTIONS,
-      validation: (rule) => rule.custom((value) => requireAsset(value, "a poster image")),
+      validation: (rule) => [rule.custom((value) => requireAsset(value, "a poster image")), rule.custom(rejectGps)],
     }),
     altField,
     nameField,

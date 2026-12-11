@@ -152,7 +152,8 @@ export const project = defineType({
       title: "Cover image",
       type: "projectImage",
       group: "media",
-      description: "The main image, used on cards and as the first slide.",
+      description:
+        "The main image, used on cards and as the first slide. Photos must not carry GPS location: see the editor guide to turn it off on your phone.",
       validation: (rule) => rule.required(),
     }),
     defineField({

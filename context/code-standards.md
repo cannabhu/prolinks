@@ -53,6 +53,9 @@
 
 - `npm run cms:pull` (`scripts/cms/pull.ts`) writes the snapshot; it is the `prebuild` step. `next dev` does not pull: run it to refresh locally.
 - `npm run video:compress -- <file>` (`scripts/video/compress.ts`) prepares a clip for the Studio. It never overwrites the input.
+- `npm run cms:audit` (`scripts/cms/audit.ts`) checks published content: GPS in any upload (exit 1), videos over 25 MB, small images, weak alt text, picks in code, unused files, Free-plan use. GPS results are cached by asset id in `.cms-audit-cache.json` (gitignored); `-- --fresh` ignores the cache. Run it before a deploy and after editors add content.
+- `npm run assets:prune` in `studio/` lists files no document uses (drafts included); `-- --delete` deletes them. It never touches files uploaded in the last 24 hours.
+- When a Studio field label changes, update `docs/editor-guide.md` and the `FIELD` labels in `scripts/cms/audit.ts`.
 - The legacy media scripts live in `scripts/media/` (`npm run media:images`, `npm run media:video`, `npm run media:og`). The site no longer reads their output; they stay until the production Sanity import (spec 24 Phase B).
 - Scripts are written in TypeScript and run with `tsx`.
 - The HTML audit lives in `scripts/audit/html.ts` and runs as `npm run audit` after `npm run build`. It reads `.next/server/app/`, needs no browser, and exits non-zero on a failed check.
