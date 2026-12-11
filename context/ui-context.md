@@ -9,7 +9,7 @@ All colors are declared once in `app/globals.css` inside `@theme` (Tailwind v4) 
 | Role | CSS variable | Value | Utilities | Rule |
 | --- | --- | --- | --- | --- |
 | Brand | `--color-brand` | `#D66C17` | `bg-brand`, `border-brand`, `fill-brand` | Fills, CTAs, highlight blocks, arrow buttons. **Never text on white** (3.5:1, fails AA at body size). Text and icons on brand use `text-on-brand`, never ink or white |
-| On brand | `--color-on-brand` | `#2B1405` | `text-on-brand` | Text and icons on `bg-brand` fills (pills, arrow buttons, stat tile, wordmark, badges). Warm deep brown, 5.0:1 on brand (passes AA). Softer than pure ink, which felt harsh on orange (6.0:1). Never on white or surface |
+| On brand | `--color-on-brand` | `#2B1405` | `text-on-brand` | Text and icons on `bg-brand` fills (pills, arrow buttons, wordmark, badges). Warm deep brown, 5.0:1 on brand (passes AA). Softer than pure ink, which felt harsh on orange (6.0:1). Never on white or surface |
 | Ink | `--color-ink` | `#000000` | `text-ink`, `bg-ink`, `border-ink` | Headings, body headings, copyright bar, focus ring (text on brand uses On brand) |
 | Copy | `--color-copy` | `#5C5C5C` | `text-copy` | Body text (6.7:1 on white, passes AA) |
 | Copy subtle | `--color-copy-subtle` | `#969696` | `text-copy-subtle`, `bg-copy-subtle` | Text 18px+ or decorative only (dot grid, captions ≥18px). Fails AA at body size |
@@ -49,7 +49,7 @@ Type scale: hero `text-5xl md:text-7xl lg:text-8xl`, section `text-4xl md:text-6
 - **Dot grid** (`DotGrid`): a decorative SVG pattern of `fill-copy-subtle/40` dots, placed behind headings and image corners. `aria-hidden`.
 - **Section heading** (`SectionHeading`): the label line above a masked-reveal heading, with `align` and `invert` options.
 - **Highlight block:** a solid `bg-brand` square behind a big numeral ("25+").
-- **Stat tiles:** alternate `bg-surface` and `bg-brand`, with a big Montserrat number and an uppercase label.
+- **Stat tiles:** as in the template, small square tiles with gaps between them, alternating `bg-surface` and `bg-brand`. A big Montserrat number and an uppercase label start inside the square and run past its right edge onto white, so the text is `text-ink` on both fills (ink on brand is 6.0:1).
 - **Mosaic:** an edge-to-edge grid of images with no gaps, of varied spans.
 - **Footer:** a `bg-surface` band with contact columns and a pill CTA overlapping its top edge, plus an `bg-ink text-base` copyright bar.
 

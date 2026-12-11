@@ -367,7 +367,7 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
     - `video:compress` on a copy of a raw portrait clip: 3.0 MB → 0.3 MB at crf 28, 720×1280 H.264 High, yuv420p, 30 fps, no audio stream, moov first, no metadata, poster 720×1280; the input is unchanged. The over-25 MB retry path was not run (it would take minutes per clip).
     - Lighthouse mobile (one run each, `next start`): `/` 84, LCP 4.4 s; `/work` 87, LCP 4.1 s; `/work/sidi-ayokas-place` 90, LCP 3.6 s; CLS 0 on all. Spec 20 final: 83 / 84 / 81, LCP 4.8 / 4.5 / 5.3 s. No `.mp4` and no local `/media/` request on load.
   - Browser check: the owner confirmed everything works (2026-12-11): home hero cut-out, a project page (slider, gallery, lightbox), `sidi-ayokas-place` videos, and the `/work` filters.
-  - **Moving to the production Sanity project (later):** set `SANITY_STUDIO_PROJECT_ID` in `studio/.env` (and `deployment.appId` in `studio/sanity.cli.ts` if the Studio is redeployed there), then in `studio/`: `npm run import -- --dry-run`, `npm run import`, `npm run import:verify`; set `SANITY_PROJECT_ID` in the root `.env.local` (and later on the host), run `npm run cms:pull`, and rebuild. Editors added in the old project must be re-invited. Then Phase B (the initial commit it needed exists since 2026-12-11).
+  - **Moving to the production Sanity project:** see "Production Sanity project: steps" under Next Up.
 - 25-cms-audit-and-guide (built 2026-12-11). Renamed from 25-cms-publish-flow: the webhook needs the host's deploy hook, so it moved to 26. Found while writing the spec: the Sanity CDN serves an asset's original bytes (sha1 matched) for a plain URL whose `Accept` header includes the file's type, so EXIF location in an uploaded photo is public even if it is never published.
   - Built: `scripts/cms/gps.ts` (shared GPS detector), `scripts/cms/audit.ts` (`npm run cms:audit`), `scripts/cms/client.ts` (moved out of `pull.ts`; pull output unchanged), `studio/scripts/prune-assets.ts` (`npm run assets:prune`), `rejectGps` in `studio/schemaTypes/validation.ts` (on cover, hero, design, progress and poster images), editor-guide pointers in the alt text and cover descriptions, `docs/editor-guide.md`, `exifr@^7.1.3` (root dev dependency only), `.cms-audit-cache.json` in `.gitignore`. Deviations are listed at the top of the spec.
   - Checks (2026-12-11), all passed:
@@ -381,7 +381,43 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 
 ## Next Up
 
-- Production Sanity project (owner): create it, then follow "Moving to the production Sanity project" under 24 above. Afterwards, spec 24 Phase B.
+- Production Sanity project (owner): create it, then follow the steps below. Afterwards, spec 24 Phase B.
+
+### Production Sanity project: steps
+
+Agreed with the owner on 2026-12-11. Copy the development project (`t1er9yms`) with Sanity's own export and import. That copies every document, image and video, including any Studio edits made since the spec 23 import. No code changes are needed: only the project id in three settings, then a fresh snapshot.
+
+- Fallback: if the old project can't be reached, run the spec 23 import from the local files instead (`npm run import` in `studio/`). It misses later Studio edits.
+- `NEW_ID` below is the new project's id (sanity.io/manage).
+- Run every command in `studio/`. The CLI flags were checked against the installed Sanity CLI on 2026-12-11.
+
+1. **Export** (signed in with the account that owns `t1er9yms`): `npx sanity dataset export production prolinks-export.tar.gz -p t1er9yms`. This writes one file with every document, image and video (about 50 MB).
+2. **Sign in with the production account**, only if it is a different account: `npx sanity logout`, then `npx sanity login`.
+3. **Prepare the new project:**
+   - `npx sanity dataset create production --visibility public -p NEW_ID`. The dataset must be public: `cms:pull` reads it without a token. If it already exists, check it with `npx sanity dataset visibility get production -p NEW_ID`.
+   - `npx sanity cors add http://localhost:3333 --credentials -p NEW_ID`, so the local Studio (`npm run dev`) can reach it.
+4. **Import:** `npx sanity dataset import prolinks-export.tar.gz production -p NEW_ID`. It uploads the images and videos again and recreates the 11 projects.
+5. **Point the Studio at it:**
+   - `studio/.env`: set `SANITY_STUDIO_PROJECT_ID=NEW_ID`.
+   - `studio/sanity.cli.ts`: delete the `appId` line (it is the old deployment).
+   - Run `npm run deploy` and choose a hostname. To reuse the old hostname, first run `npx sanity undeploy -p t1er9yms`.
+   - Put the new `appId` that deploy prints back into `sanity.cli.ts`.
+   - Invite the editors in sanity.io/manage.
+6. **Point the site at it:** in the root `.env.local`, set `SANITY_PROJECT_ID=NEW_ID`. Later, set it on the host too (spec 26).
+7. **Check:**
+   - In `studio/`: `npm run import:verify` (11 projects and 146 media entries match) and `npm run assets:prune` (0 unused).
+   - At the root:
+     - `npm run cms:pull` (11 projects, 146 media entries)
+     - `npm run cms:audit` (0 errors, the same 23 warnings; the GPS cache still applies, because asset ids are content hashes)
+     - `npm run build && npm start` (browser check)
+   - Open the new Studio and look through it.
+8. **After it passes:**
+   - Update `t1er9yms` in this tracker (Environment Variables, Human Inputs) and in the snapshot commit.
+   - Commit `content/cms.generated.json` and the new `appId`.
+   - Keep the old project until all of step 7 passes, then delete it if wanted.
+   - Then spec 24 Phase B.
+
+Who does what: the owner runs steps 1–4 and the deploy in step 5 (they need sign-in and answer prompts). With `NEW_ID`, Claude can make the setting changes in steps 5–6, run step 7 and do step 8.
 - 26-deploy: needs the hosting choice. Includes the publish webhook (moved from 25) and setting `SANITY_PROJECT_ID` / `SANITY_DATASET` on the host.
 
 ## Open Questions
@@ -421,6 +457,7 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - Production Sanity account and project (then re-run the import; see 24 in In Progress)
 - Redeploy the Studio (`npm run deploy` in `studio/`) so editors get the spec 25 GPS check; it isn't live until then
 - Editors to invite in the Studio, and the Studio address and help contacts for `docs/editor-guide.md` (its TODOs; spec 25)
+- Upload the footer cut-out (2026-12-11): in the Studio, open Westgate Mall → Hero images, add `media-source/westgate-mall/footer-cutout.png`, name it `footer-cutout`, turn on "Home page only", write an alt text, publish. Then `npm run cms:pull`. Until then the build warns `Footer pick westgate-mall/footer-cutout not found: not shown` and the footer has no image. Check its edges (made with macOS Vision; small rough bits along the scaffolding).
 - Hosting choice for spec 26 (Vercel Hobby is non-commercial; Vercel Pro or a free host that allows commercial use)
 
 ## Environment Variables
@@ -450,3 +487,6 @@ Full detail is in `context/roadmap.md`. Tick each spec as it is completed.
 - `.cms-audit-cache.json` (gitignored) holds the audit's GPS result per asset id. It is local: a fresh clone downloads every file once on its first `npm run cms:audit` (about 51 MB today). Delete it, or pass `-- --fresh`, to check everything again.
 - ffmpeg 9.1 (Homebrew, installed by the owner) provides ffprobe and libx264. sharp's prebuilt binaries can't decode HEIC, so spec 03 converts HEIC with macOS `sips` first.
 - Media sources that need originals or replacements are listed under 03 → Weak media. Add them to Human Inputs if the owner agrees.
+- Mobile fixes (2026-12-11): the home hero carousel no longer has a negative top margin below `md` (`-mt-16` overlapped the "View our work" pill on phones; `md:-mt-40` is unchanged). From `md` up, the hero text column has `md:pb-48` instead of `md:py-0`, so the carousel's 160px overlap can't reach the CTA on tablets (iPad Mini 768, iPad Pro 1032) or short desktop viewports; checked with screenshots at 768×1024, 1032×1376 and 1440×800. The footer "Contact us now" pill is `whitespace-nowrap`, because its absolutely positioned `left-1/2` wrapper only had half the footer's width and wrapped "now" onto a second line.
+- Stats tiles restyled to match `home-5.png` (2026-12-11): each stat is a `4/3` slot holding a square (`::before`, 75% wide) with gaps between slots; number and label are `text-ink`, start at 15% and overflow the square onto white. Labels reserve two lines (`min-h-[2lh]`) so numbers line up. Figures unchanged (spec 11's computed stats, not the template's filler). `ui-context.md` updated to match.
+- Footer image (2026-12-11, `home-7.png`): from `xl` a transparent cut-out stands at the footer's right edge, on the page bottom, rising above the grey band, in place of the template's crane (never used, per `ui-context.md`). Source: westgate-mall `frame-complete` (`IMG_20151026_160426.jpg`), cut out with macOS Vision (`VNGenerateForegroundInstanceMaskRequest`), resized to 1308×1600, saved as `media-source/westgate-mall/footer-cutout.png` (gitignored). It is on the right because the photo is cut straight on that side; it is not mirrored, which would misrepresent the building. Pick in `content/footer.ts`, resolved by the new `findMediaPick` (no cover fallback). From `xl` the columns are `1fr auto auto` with right padding that clears the image. Below `xl` nothing changes (at 1024 the brand column was squeezed to one word per line). Checked with a temporary local stand-in at 1024, 1280 and 1440, and on `/contact`; the stand-in is removed. Not live until the owner uploads it (Human Inputs). Once uploaded, Sanity has 147 media entries: the production checks' "146" (`import:verify`, `cms:pull`) become 147, and `import:verify` will fail with `westgate-mall heroImages: 2 item(s) in Sanity, 1 in the manifest`, which is expected (the cut-out was added in the Studio, not through the legacy manifest).

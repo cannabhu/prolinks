@@ -70,6 +70,23 @@ export function getMediaPick({ slug, name }: MediaPick, where: string): Generate
   return fallback;
 }
 
+/**
+ * An optional image picked in code, for decoration that only works as that exact image (for
+ * example a transparent cut-out). Unlike `getMediaPick` there is no cover fallback: a missing
+ * pick logs a build warning and returns `undefined`, so the caller renders nothing.
+ */
+export function findMediaPick({ slug, name }: MediaPick, where: string): GeneratedMedia | undefined {
+  const item = findByName(slug, name);
+  if (item && item.role !== "video") return item;
+
+  const message = `${where} pick ${slug}/${name} not found: not shown`;
+  if (!warned.has(message)) {
+    warned.add(message);
+    console.warn(message);
+  }
+  return undefined;
+}
+
 function findByName(slug: ProjectSlug, name: string): GeneratedMedia | undefined {
   return media.find((entry) => entry.slug === slug && entry.name === name);
 }

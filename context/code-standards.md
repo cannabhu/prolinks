@@ -40,7 +40,7 @@
 - Unknown values are the string `"TODO"` (or `null` for optional numbers), listed in the tracker's Human Inputs Needed. Components must not render `"TODO"` in production: use `isTodo()` from `lib/content.ts` to hide that part of the UI.
 - Images render only via `components/ui/media-image.tsx`, which uses a plain `<img>` with a `srcset` of Sanity CDN URLs. That one file disables `@next/next/no-img-element` with a comment that explains why (the CDN resizes the media). Use `next/image` nowhere else.
 - Project copy and media come from Sanity through `content/cms.generated.json`. Read them only through `lib/projects.ts`, `lib/media.ts` and `lib/project-media.ts`, never by importing the snapshot elsewhere.
-- Images picked in code use `getMediaPick` (warns and falls back). Use `getMediaByName` (throws) only where the image must exist.
+- Images picked in code use `getMediaPick` (warns and falls back). Use `findMediaPick` (warns and returns `undefined`, so the caller renders nothing) for decoration that only works as that exact image, such as a cut-out. Use `getMediaByName` (throws) only where the image must exist.
 - A client component must never import `lib/media`, `lib/projects` or content, directly or through another module: that ships the whole snapshot to the browser. Put client-safe helpers in their own file (as `lib/work-filters.ts`).
 - Never reference `media-source/` from app code.
 

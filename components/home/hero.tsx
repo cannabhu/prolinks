@@ -38,7 +38,8 @@ export function Hero() {
             className="size-full object-contain object-left"
           />
         </Parallax>
-        <div className="relative px-5 py-10 md:px-12 md:py-0">
+        {/* md:pb-48 reserves room for the carousel's md:-mt-40 overlap, so it never covers the CTA. */}
+        <div className="relative px-5 py-10 md:px-12 md:pt-0 md:pb-48">
           <DotGrid cols={6} rows={5} className="absolute -top-6 right-5 hidden md:block" />
           <div className="relative flex flex-col items-start gap-5">
             <Reveal
@@ -60,7 +61,7 @@ export function Hero() {
           </div>
         </div>
       </div>
-      <div className="relative z-10 mx-auto max-w-3xl px-5 -mt-16 md:-mt-40">
+      <div className="relative z-10 mx-auto max-w-3xl px-5 md:-mt-40">
         <div className="relative rounded-2xl bg-base shadow-xl overflow-hidden">
           <Carousel label="Featured projects">
             {featured.map((project) => (

@@ -31,7 +31,7 @@ There is no database, no auth, no API routes and no runtime server work. The sit
   - `components/ui/`: shared presentational pieces (buttons, section heading, dot grid)
 - `content/seo.ts` holds the default share image choice.
 - `content/`: all copy and facts. These files are the only place text that describes Prolinks may appear.
-- `lib/`: pure helpers: `contact-links.ts`, `media.ts` (look up media in the snapshot; `getMediaPick` for picks made in code), `projects.ts` (queries such as by sector or status, and related projects), `work-filters.ts` (the `/work` filter helpers and types; client-safe, so it must never import content, `lib/media` or `lib/projects`), `work.ts` (`getWorkItems()`), `content.ts` (`isTodo()` and other content guards), `seo.ts` (`getSiteUrl()`, `pageMetadata()`, description and share-image helpers) and `structured-data.ts` (the home JSON-LD).
+- `lib/`: pure helpers: `contact-links.ts`, `media.ts` (look up media in the snapshot; `getMediaPick` for picks made in code, `findMediaPick` for optional decorative picks), `projects.ts` (queries such as by sector or status, and related projects), `work-filters.ts` (the `/work` filter helpers and types; client-safe, so it must never import content, `lib/media` or `lib/projects`), `work.ts` (`getWorkItems()`), `content.ts` (`isTodo()` and other content guards), `seo.ts` (`getSiteUrl()`, `pageMetadata()`, description and share-image helpers) and `structured-data.ts` (the home JSON-LD).
 - `scripts/cms/`: `pull.ts` (`npm run cms:pull`, also the `prebuild` step), `schema.ts` (the GROQ query and its raw-result schema), `client.ts` (project, dataset and one published GROQ GET), `audit.ts` (`npm run cms:audit`, spec 25) and `gps.ts` (GPS detection in image and MP4 bytes; uses only `fetch`, `Uint8Array` and exifr, because the Studio imports it too). Never imported by the app.
 - `scripts/video/compress.ts`: `npm run video:compress -- <file>`, a developer helper. Never imported by the app.
 - `scripts/media/`: the legacy local pipeline, run manually with npm scripts. Never imported by the app. Kept until the production Sanity import (spec 24 Phase B).
@@ -52,7 +52,7 @@ There is no database, no auth, no API routes and no runtime server work. The sit
 - **Curation:** `content/media-curation.ts` lists, for each slug, which raw files to publish and the role of each: `cover | hero | design | progress | video`.
 - **Generated media:** `public/media/<slug>/<name>-<width>.webp` at widths 640, 1280 and 2048. A source narrower than a tier gets no larger tiers (no upscaling): its top file is the next tier up, capped at the source width. Videos are at `public/media/<slug>/<name>.mp4` with a poster at `<name>-poster.webp`. A `video` manifest entry has `src`, `poster`, an empty `srcset`, and the output `width` / `height`; read videos with `getVideos(slug)`, never `MediaImage`. A `video` curation row may set `clip: { start, seconds }`.
 - **Media manifest:** `content/media.generated.json` is written by the pipeline and never edited by hand. Each entry holds slug, name, role, width, height, `blurDataURL`, `srcset` paths, and `alt` (copied from curation).
-- **Copy:** project copy is in Sanity (`content/projects.ts` is the legacy source for the import). `content/company.ts`, `content/team.ts`, `content/site.ts`, `content/about.ts`, `content/home.ts` and `content/seo.ts` stay in code.
+- **Copy:** project copy is in Sanity (`content/projects.ts` is the legacy source for the import). `content/company.ts`, `content/team.ts`, `content/site.ts`, `content/about.ts`, `content/home.ts`, `content/footer.ts` and `content/seo.ts` stay in code.
 
 ## Content Model (defined once, in `types/content.ts`)
 
@@ -96,7 +96,7 @@ There is no database, no auth, no API routes and no runtime server work. The sit
 
 1. All copy and facts come from `content/`. Components and pages never hardcode text that describes Prolinks.
 2. No invented facts. Anything not in `context/source/` is a `TODO` in `content/` and is listed in the tracker's Human Inputs Needed.
-3. The app serves media only from the Sanity CDN, through `lib/media.ts` and the snapshot. Nothing outside `scripts/media/` references `media-source/`. An image picked in code (`content/home.ts`, `content/about.ts`, `content/seo.ts`) resolves through `getMediaPick`, which warns and falls back to a cover instead of failing the build.
+3. The app serves media only from the Sanity CDN, through `lib/media.ts` and the snapshot. Nothing outside `scripts/media/` references `media-source/`. An image picked in code (`content/home.ts`, `content/about.ts`, `content/seo.ts`) resolves through `getMediaPick`, which warns and falls back to a cover instead of failing the build. The footer cut-out (`content/footer.ts`) resolves through `findMediaPick`: when missing it warns and the footer shows no image.
 4. Every contact action goes through `lib/contact-links.ts`.
    - Absolute URLs come only from `getSiteUrl()` (never invented; never localhost in production). When it is `null`, canonical, `og:url`, `og:image`, the sitemap entries and the robots `Sitemap:` line are omitted.
 5. Every animation respects `prefers-reduced-motion`. Under reduced motion, content renders in its final state.

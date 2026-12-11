@@ -30,20 +30,29 @@ export function Stats() {
             </ImageReveal>
           </div>
           <div className="relative lg:col-span-7">
-            <DotGrid cols={4} rows={5} className="absolute -top-10 right-0 hidden md:block" />
-            <dl className="relative grid grid-cols-2 md:grid-cols-4">
+            <DotGrid cols={12} rows={4} className="absolute -top-16 right-0 hidden md:block" />
+            {/*
+              As in the template: a small square tile per stat, with gaps between them. The
+              number and label start inside the square and run past its right edge onto white,
+              so the text is ink on both fills. The square is a ::before, keeping dt/dd direct
+              children of the dl's group div.
+            */}
+            <dl className="relative grid grid-cols-2 gap-x-8 gap-y-10 md:grid-cols-4 lg:gap-x-6 xl:gap-x-8">
               {stats.map((stat, index) => (
                 <Reveal
                   key={stat.label}
                   delay={Math.min(index * 0.06, 0.4)}
-                  className={`aspect-square flex flex-col-reverse justify-center p-4 ${index % 2 === 0 ? "bg-surface text-ink" : "bg-brand text-on-brand"}`}
+                  className={`relative isolate flex aspect-[4/3] flex-col justify-center pl-[15%] text-ink before:absolute before:inset-y-0 before:left-0 before:-z-10 before:w-3/4 ${index % 2 === 0 ? "before:bg-surface" : "before:bg-brand"}`}
                 >
-                  <dt className="font-display text-sm font-bold uppercase">{stat.label}</dt>
-                  <dd>
+                  {/* Two lines reserved for every label, so the numbers line up across tiles. */}
+                  <dt className="min-h-[2lh] font-display text-sm font-bold uppercase leading-tight">
+                    {stat.label}
+                  </dt>
+                  <dd className="order-first">
                     <Counter
                       value={stat.value}
                       suffix={stat.suffix}
-                      className="font-display text-4xl md:text-5xl font-extrabold"
+                      className="font-display text-4xl font-extrabold leading-none md:text-5xl lg:text-4xl xl:text-5xl"
                     />
                   </dd>
                 </Reveal>
